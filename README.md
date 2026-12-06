@@ -640,3 +640,12 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
 
 + 掌握工程结构规范， 遵循《阿里巴巴JAVA开发手册》的规范， 养成良好的编程风格。
 + Spring Cloud Alibaba微服务环境搭建， 完成搭建网关、用户服务、Nacos服务。
+
+## 联系
+
+课程整理与练习代码，仅作参考；有疑问可以直接找我：
+
+- 邮箱：[747011882@qq.com](mailto:747011882@qq.com)
+- QQ：747011882 · QQ 群：[661543188](https://qm.qq.com/cgi-bin/qm/qr?k=gNgch-wCkfUu-QbI7DZSudrax2BN7vY0)
+- 微信公众号：心飞为你飞
+- Gitee：[gitee.com/itxinfei](https://gitee.com/itxinfei) · GitHub：[github.com/itxinfei](https://github.com/itxinfei)

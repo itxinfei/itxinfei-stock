@@ -6,6 +6,8 @@ import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -20,7 +22,7 @@ import java.util.List;
  * <p>Copyright:Copyright(c)2019</p>
  */
 @Repository
-public interface AuthorityRoleMenuRepository extends PagingAndSortingRepository<AuthorityRoleMenu, Long>, JpaSpecificationExecutor<AuthorityRoleMenu> {
+public interface AuthorityRoleMenuRepository extends CrudRepository<AuthorityRoleMenu, Long>, PagingAndSortingRepository<AuthorityRoleMenu, Long>, JpaSpecificationExecutor<AuthorityRoleMenu> {
 
 
     /**

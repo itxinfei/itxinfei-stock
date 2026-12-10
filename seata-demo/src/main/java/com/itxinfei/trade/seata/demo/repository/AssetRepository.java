@@ -19,11 +19,13 @@ package com.itxinfei.trade.seata.demo.repository;
 import com.itxinfei.trade.seata.demo.entity.Asset;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
 /**
  * The interface Asset repository.
  */
 @Repository
-public interface AssetRepository extends PagingAndSortingRepository<Asset, String>, JpaSpecificationExecutor<Asset> {
+public interface AssetRepository extends CrudRepository<Asset, String>, PagingAndSortingRepository<Asset, String>, JpaSpecificationExecutor<Asset> {
 }

@@ -4,6 +4,8 @@ import com.itxinfei.bulls.stock.entity.product.TradeStock;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
@@ -12,7 +14,7 @@ import java.util.List;
  * <p>Description: 产品管理数据层接口 </p>
  */
 @Repository
-public interface TradeStockRepository  extends PagingAndSortingRepository<TradeStock, Long>, JpaSpecificationExecutor<TradeStock> {
+public interface TradeStockRepository  extends CrudRepository<TradeStock, Long>, PagingAndSortingRepository<TradeStock, Long>, JpaSpecificationExecutor<TradeStock> {
 
     TradeStock findByCode(@Param("code") String code);
 

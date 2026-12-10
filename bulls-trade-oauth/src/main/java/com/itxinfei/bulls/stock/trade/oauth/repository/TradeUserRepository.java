@@ -3,6 +3,8 @@ package com.itxinfei.bulls.stock.trade.oauth.repository;
 import com.itxinfei.bulls.stock.entity.user.TradeUser;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
 /**
@@ -14,7 +16,7 @@ import org.springframework.stereotype.Repository;
  * @date 2020/1/2
  */
 @Repository("tradeUserRepository")
-public interface TradeUserRepository extends PagingAndSortingRepository<TradeUser, Long>, JpaSpecificationExecutor<TradeUser> {
+public interface TradeUserRepository extends CrudRepository<TradeUser, Long>, PagingAndSortingRepository<TradeUser, Long>, JpaSpecificationExecutor<TradeUser> {
 
     /**
      * 根据用户账号获取用户对象

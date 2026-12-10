@@ -9,6 +9,8 @@ import org.springframework.data.querydsl.binding.QuerydslBindings;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 
 import com.itxinfei.bulls.stock.entity.product.QTradeStock;
 import com.itxinfei.bulls.stock.entity.product.TradeStock;
@@ -27,7 +29,7 @@ import io.swagger.annotations.ApiOperation;
  * <p>Copyright:Copyright(c)2020</p>
  */
 @RepositoryRestResource(path = "/authorityTradeStock")
-public interface TradeStockRepository extends QuerydslPredicateExecutor<TradeStock>, QuerydslBinderCustomizer<QTradeStock>, PagingAndSortingRepository<TradeStock, Long>, JpaSpecificationExecutor<TradeStock> {
+public interface TradeStockRepository extends QuerydslPredicateExecutor<TradeStock>, QuerydslBinderCustomizer<QTradeStock>, CrudRepository<TradeStock, Long>, PagingAndSortingRepository<TradeStock, Long>, JpaSpecificationExecutor<TradeStock> {
 
     @Override
     default public void customize(QuerydslBindings bindings, QTradeStock obj) {

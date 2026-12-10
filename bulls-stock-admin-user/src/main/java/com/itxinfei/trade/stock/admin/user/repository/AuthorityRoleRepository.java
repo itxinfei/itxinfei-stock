@@ -14,6 +14,8 @@ import org.springframework.data.querydsl.binding.QuerydslBindings;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 
 import java.util.List;
 
@@ -26,7 +28,7 @@ import java.util.List;
  * <p>Copyright:Copyright(c)2019</p>
  */
 @RepositoryRestResource(path = "/authorityRole")
-public interface AuthorityRoleRepository extends QuerydslPredicateExecutor<AuthorityRole>, QuerydslBinderCustomizer<QAuthorityRole>, PagingAndSortingRepository<AuthorityRole, Long>, JpaSpecificationExecutor<AuthorityRole> {
+public interface AuthorityRoleRepository extends QuerydslPredicateExecutor<AuthorityRole>, QuerydslBinderCustomizer<QAuthorityRole>, CrudRepository<AuthorityRole, Long>, PagingAndSortingRepository<AuthorityRole, Long>, JpaSpecificationExecutor<AuthorityRole> {
 
     @Override
     default public void customize(QuerydslBindings bindings, QAuthorityRole obj) {

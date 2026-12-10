@@ -9,6 +9,8 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 
 import java.util.List;
 
@@ -21,7 +23,7 @@ import java.util.List;
  * <p>Copyright:Copyright(c)2019</p>
  */
 @RepositoryRestResource(path = "/authorityMenuOperation")
-public interface AuthorityMenuOperationRepository extends PagingAndSortingRepository<AuthorityMenuOperation, Long>, JpaSpecificationExecutor<AuthorityMenuOperation> {
+public interface AuthorityMenuOperationRepository extends CrudRepository<AuthorityMenuOperation, Long>, PagingAndSortingRepository<AuthorityMenuOperation, Long>, JpaSpecificationExecutor<AuthorityMenuOperation> {
 
 
     @ApiOperation(value = "根据角色ID查找对应的菜单操作信息")

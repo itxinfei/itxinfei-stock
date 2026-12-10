@@ -6,6 +6,8 @@ import org.springframework.cache.annotation.CacheEvict;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
@@ -14,7 +16,7 @@ import java.util.List;
  * <p>Description:  股票K线数据接口</p>
  */
 @Repository
-public interface TradeStockKlineRepository  extends PagingAndSortingRepository<TradeStockKline, Long>, JpaSpecificationExecutor<TradeStockKline> {
+public interface TradeStockKlineRepository  extends CrudRepository<TradeStockKline, Long>, PagingAndSortingRepository<TradeStockKline, Long>, JpaSpecificationExecutor<TradeStockKline> {
 
     /**
      * 保存K线数据

@@ -10,6 +10,8 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.transaction.annotation.Transactional;
 
 import java.util.List;
@@ -23,7 +25,7 @@ import java.util.List;
  * <p>Copyright:Copyright(c)2019</p>
  */
 @RepositoryRestResource(path = "/authorityUserRole")
-public interface AuthorityUserRoleRepository extends PagingAndSortingRepository<AuthorityUserRole, Long>, JpaSpecificationExecutor<AuthorityUserRole> {
+public interface AuthorityUserRoleRepository extends CrudRepository<AuthorityUserRole, Long>, PagingAndSortingRepository<AuthorityUserRole, Long>, JpaSpecificationExecutor<AuthorityUserRole> {
 
     @ApiOperation(value = "根据用户ID获取所有已分配的角色")
     @ApiImplicitParams({

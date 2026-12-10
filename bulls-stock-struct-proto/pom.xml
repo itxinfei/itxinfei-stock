@@ -40,5 +40,10 @@
             <artifactId>grpc-stub</artifactId>
             <version>1.22.1</version>
         </dependency>
+        <!-- gRPC 生成代码使用 jakarta.annotation.Generated（Boot 4 基线），版本由 BOM 管理 -->
+        <dependency>
+            <groupId>jakarta.annotation</groupId>
+            <artifactId>jakarta.annotation-api</artifactId>
+        </dependency>
     </dependencies>
 </project>

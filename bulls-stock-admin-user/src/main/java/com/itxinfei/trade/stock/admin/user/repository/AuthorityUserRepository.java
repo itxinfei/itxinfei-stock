@@ -6,6 +6,8 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.data.repository.query.Param;
 import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.transaction.annotation.Transactional;
 
 import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
@@ -18,7 +20,7 @@ import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
  * <p>Copyright:Copyright(c)2020</p>
  */
 @RepositoryRestResource(path = "/authorityUser")
-public interface AuthorityUserRepository extends PagingAndSortingRepository<AuthorityUser, Long>, JpaSpecificationExecutor {
+public interface AuthorityUserRepository extends CrudRepository<AuthorityUser, Long>, PagingAndSortingRepository<AuthorityUser, Long>, JpaSpecificationExecutor {
 
     /**
      * 根据账号修改用户密码

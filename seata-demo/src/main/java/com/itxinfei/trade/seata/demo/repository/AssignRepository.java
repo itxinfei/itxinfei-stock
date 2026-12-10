@@ -19,6 +19,8 @@ package com.itxinfei.trade.seata.demo.repository;
 import com.itxinfei.trade.seata.demo.entity.AssetAssign;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
 /**
@@ -26,6 +28,6 @@ import org.springframework.stereotype.Repository;
  */
 @Repository
 public interface AssignRepository
-	extends PagingAndSortingRepository<AssetAssign, String>, JpaSpecificationExecutor<AssetAssign> {
+	extends CrudRepository<AssetAssign, String>, PagingAndSortingRepository<AssetAssign, String>, JpaSpecificationExecutor<AssetAssign> {
 
 }

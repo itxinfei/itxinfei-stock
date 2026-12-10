@@ -101,8 +101,8 @@ security:
 #mybatis 配置
 mybatis:
   mapper-locations:
-    - classpath:com/itcast/trade/bulls/stock/user/dao/mapper/*.xml
-    - classpath:com/itcast/bulls/stock/common/system/dao/mapper/*Mapper.xml
+    - classpath:com/itxinfei/trade/bulls/stock/user/dao/mapper/*.xml
+    - classpath:com/itxinfei/bulls/stock/common/system/dao/mapper/*Mapper.xml
 
 # ceph swift 认证信息配置
 ceph:

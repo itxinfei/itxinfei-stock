@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>bulls-stock</artifactId>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <version>1.0.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -14,34 +14,24 @@
     <dependencies>
         <!-- OATUH2 的核心组件 -->
         <dependency>
-            <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-starter-oauth2</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-oauth2-resource-server</artifactId>        </dependency>
         <!-- Spring Security 依赖 -->
         <dependency>
-            <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-starter-security</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-security</artifactId>        </dependency>
         <!-- 自动化缓存依赖 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-cache</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <artifactId>spring-boot-starter-cache</artifactId>        </dependency>
         <!--缓存依赖-->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-redis</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <artifactId>spring-boot-starter-data-redis</artifactId>        </dependency>
         <!-- jpa -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-jpa</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <artifactId>spring-boot-starter-data-jpa</artifactId>        </dependency>
         <!-- Nacos服务注册发现依赖 -->
         <dependency>
             <groupId>com.alibaba.cloud</groupId>
@@ -49,13 +39,13 @@
         </dependency>
         <!-- 公用utils工具的依赖 -->
         <dependency>
-            <groupId>com.itcast.trade</groupId>
+            <groupId>com.itxinfei.trade</groupId>
             <artifactId>bulls-stock-common-utils</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
         <!-- 公用实体的依赖 -->
         <dependency>
-            <groupId>com.itcast.trade</groupId>
+            <groupId>com.itxinfei.trade</groupId>
             <artifactId>bulls-stock-entity</artifactId>
             <version>${project.stock.version}</version>
         </dependency>

@@ -1,6 +1,6 @@
 syntax = "proto3";
 option java_multiple_files = true;
-option java_package = "com.itcast.bulls.stock.struct.grpc.trade";
+option java_package = "com.itxinfei.bulls.stock.struct.grpc.trade";
 option java_outer_classname = "StockFinanceServiceProto";
 
 // 资金服务的grpc接口

@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>bulls-stock</artifactId>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <version>1.0.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -14,8 +14,12 @@
 
     <modules>
         <module>bulls-stock-starter-ceph</module>
+        <!-- springfox 2.9.2 内嵌源码与 Boot 4 不兼容，改用 springdoc 后再回收
         <module>bulls-stock-starter-swagger</module>
+        -->
+        <!-- 老 spring-security-oauth2 API，迁移方案待用户定版
         <module>bulls-stock-starter-oauth2</module>
+        -->
         <module>bulls-stock-starter-grpc</module>
     </modules>
 

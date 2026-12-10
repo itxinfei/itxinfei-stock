@@ -16,7 +16,7 @@
 
 package com.itcast.trade.seata.demo.entity;
 
-import javax.persistence.*;
+import jakarta.persistence.*;
 import java.io.Serializable;
 import java.math.BigDecimal;
 

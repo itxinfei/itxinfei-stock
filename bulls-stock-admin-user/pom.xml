@@ -22,6 +22,12 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
         </dependency>
+        <!-- fastjson 兼容包（包名 com.alibaba.fastjson 不变，部署手册 §2.1 定版） -->
+        <dependency>
+            <groupId>com.alibaba</groupId>
+            <artifactId>fastjson</artifactId>
+            <version>2.0.66</version>
+        </dependency>
         <!-- Spring Restful实现组件 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
@@ -73,11 +79,11 @@
             <version>${project.stock.version}</version>
         </dependency>
 
-        <!-- swagger 自定义启动器的依赖 -->
+        <!-- swagger 文档组件（springfox 已停维护，改用 springdoc） -->
         <dependency>
-            <groupId>com.itcast.trade</groupId>
-            <artifactId>bulls-stock-starter-swagger</artifactId>
-            <version>${project.stock.version}</version>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>3.2.1</version>
         </dependency>
 
         <!-- Spring Session 组件依赖 -->
@@ -89,16 +95,12 @@
         <!-- 自动化缓存依赖 -->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-cache</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <artifactId>spring-boot-starter-cache</artifactId>        </dependency>
 
         <!--缓存依赖-->
         <dependency>
             <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-redis</artifactId>
-            <version>${spring-cloud-starter.version}</version>
-        </dependency>
+            <artifactId>spring-boot-starter-data-redis</artifactId>        </dependency>
 
     </dependencies>
 

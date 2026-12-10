@@ -8,12 +8,11 @@ import org.springframework.context.annotation.Primary;
 import org.springframework.core.annotation.Order;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.client.ClientHttpResponse;
-import org.springframework.security.config.annotation.method.configuration.EnableGlobalMethodSecurity;
+import org.springframework.security.config.Customizer;
+import org.springframework.security.config.annotation.method.configuration.EnableMethodSecurity;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
-import org.springframework.security.oauth2.config.annotation.web.configuration.EnableResourceServer;
-import org.springframework.security.oauth2.config.annotation.web.configuration.ResourceServerConfigurer;
-import org.springframework.security.oauth2.config.annotation.web.configurers.ResourceServerSecurityConfigurer;
-import org.springframework.security.oauth2.provider.token.RemoteTokenServices;
+import org.springframework.security.config.annotation.web.configurers.AbstractHttpConfigurer;
+import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.web.client.DefaultResponseErrorHandler;
 import org.springframework.web.client.RestTemplate;
 
@@ -29,41 +28,26 @@ import java.io.IOException;
 @Primary
 @Order(90)
 @Configuration
-@EnableResourceServer
-@EnableGlobalMethodSecurity(prePostEnabled = true)
-public class ResourceSecurityConfigurer implements ResourceServerConfigurer {
-
-    @Autowired
-    private RemoteTokenServices remoteTokenServices;
+@EnableMethodSecurity
+public class ResourceSecurityConfigurer {
 
     @Autowired
     private RestTemplate restTemplate;
 
     /**
-     * 远程调用， 采用RestTemplate方式
-     * @param resources
-     * @throws Exception
-     */
-    @Override
-    public void configure(ResourceServerSecurityConfigurer resources) throws Exception {
-        remoteTokenServices.setRestTemplate(restTemplate);
-        resources.tokenServices(remoteTokenServices);
-    }
-
-    /**
-     * 资源服务的安全配置
+     * 资源服务的安全配置（Boot 4：SecurityFilterChain + opaque token 内省）
+     * 内省端点等参数通过 spring.security.oauth2.resourceserver.opaquetoken.* 配置
      * @param http
      * @throws Exception
      */
-    @Override
-    public void configure(HttpSecurity http) throws Exception {
-        http.csrf().disable()
-                .authorizeRequests()
-                .antMatchers("/user/**").authenticated().and()
-                .formLogin().loginPage("/login")
-                .failureUrl("/login?error")
-                .defaultSuccessUrl("/home");
-
+    @Bean
+    SecurityFilterChain resourceServerSecurityFilterChain(HttpSecurity http) throws Exception {
+        http.csrf(AbstractHttpConfigurer::disable)
+                .authorizeHttpRequests(authorize -> authorize
+                        .requestMatchers("/user/**").authenticated()
+                        .anyRequest().permitAll())
+                .oauth2ResourceServer(oauth2 -> oauth2.opaqueToken(Customizer.withDefaults()));
+        return http.build();
     }
 
     /**
@@ -77,9 +61,9 @@ public class ResourceSecurityConfigurer implements ResourceServerConfigurer {
         RestTemplate restTemplate = new RestTemplate();
         restTemplate.setErrorHandler(new DefaultResponseErrorHandler() {
             @Override
-            public void handleError(ClientHttpResponse response) throws IOException {
-                if (response.getRawStatusCode() != HttpStatus.BAD_REQUEST.value()) {
-                    super.handleError(response);
+            public void handleError(java.net.URI url, org.springframework.http.HttpMethod method, ClientHttpResponse response) throws IOException {
+                if (response.getStatusCode() != HttpStatus.BAD_REQUEST) {
+                    super.handleError(url, method, response);
                 }
             }
         });

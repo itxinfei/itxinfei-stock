@@ -2,7 +2,6 @@ package com.itcast.stock.common.web.vo;
 
 import com.itcast.bulls.stock.common.exception.constants.ApplicationErrorCodeEnum;
 import com.itcast.bulls.stock.common.exception.constants.IErrorCodeEnum;
-import javafx.application.Application;
 
 import java.io.Serializable;
 

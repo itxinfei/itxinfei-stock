@@ -2,7 +2,7 @@ package com.itcast.bulls.stock.trade.oauth.repository;
 
 import com.itcast.bulls.stock.entity.user.TradeUser;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
-import org.springframework.data.repository.PagingAndSortingRepository;
+import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 
 /**

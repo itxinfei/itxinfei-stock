@@ -8,7 +8,7 @@ import com.itcast.stock.common.web.vo.ApiRespResult;
 import com.itcast.trade.bulls.stock.user.service.IStockUserFileService;
 import com.itcast.trade.bulls.stock.user.service.IStockUserService;
 import lombok.extern.log4j.Log4j2;
-import org.hibernate.validator.constraints.NotBlank;
+import jakarta.validation.constraints.NotBlank;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.validation.annotation.Validated;
 import org.springframework.web.bind.annotation.*;
@@ -16,7 +16,7 @@ import org.springframework.web.context.request.RequestContextHolder;
 import org.springframework.web.context.request.ServletRequestAttributes;
 import org.springframework.web.multipart.MultipartFile;
 
-import javax.servlet.http.HttpServletResponse;
+import jakarta.servlet.http.HttpServletResponse;
 import java.io.BufferedInputStream;
 import java.io.IOException;
 import java.io.InputStream;

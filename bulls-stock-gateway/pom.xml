@@ -15,7 +15,7 @@
         <!--gateway 网关依赖-->
         <dependency>
             <groupId>org.springframework.cloud</groupId>
-            <artifactId>spring-cloud-starter-gateway</artifactId>
+            <artifactId>spring-cloud-starter-gateway-server-webflux</artifactId>
         </dependency>
         <!-- spring boot 依赖 -->
         <dependency>
@@ -29,19 +29,9 @@
         </dependency>
         <!-- swagger 组件依赖 -->
         <dependency>
-            <groupId>com.itcast.trade</groupId>
-            <artifactId>bulls-stock-starter-swagger</artifactId>
-            <version>${project.stock.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>org.springframework.boot</groupId>
-                    <artifactId>spring-boot-starter-data-rest</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>io.springfox</groupId>
-                    <artifactId>springfox-data-rest</artifactId>
-                </exclusion>
-            </exclusions>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webflux-ui</artifactId>
+            <version>3.2.1</version>
         </dependency>
     </dependencies>
 </project>

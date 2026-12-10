@@ -3,8 +3,8 @@ package com.itcast.trade.stock.admin.user.controller;
 import java.net.InetAddress;
 import java.net.UnknownHostException;
 
-import javax.servlet.http.HttpServletRequest;
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpServletRequest;
+import jakarta.servlet.http.HttpSession;
 
 import lombok.extern.log4j.Log4j2;
 import org.springframework.web.context.request.RequestContextHolder;

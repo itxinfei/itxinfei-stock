@@ -20,7 +20,7 @@ import static io.grpc.stub.ServerCalls.asyncUnimplementedUnaryCall;
  * 限价委托下单服务接口
  * </pre>
  */
-@javax.annotation.Generated(
+@jakarta.annotation.Generated(
     value = "by gRPC proto compiler (version 1.10.0)",
     comments = "Source: grpc/StockPendingService.proto")
 public final class StockPendingServiceGrpc {

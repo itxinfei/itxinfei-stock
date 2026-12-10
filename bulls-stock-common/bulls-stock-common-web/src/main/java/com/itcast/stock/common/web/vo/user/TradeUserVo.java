@@ -3,8 +3,8 @@ package com.itcast.stock.common.web.vo.user;
 import com.itcast.stock.common.web.vo.BaseVo;
 import lombok.Data;
 
-import javax.validation.constraints.NotBlank;
-import javax.validation.constraints.Size;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.Size;
 
 /**
  * <p>Description: </p>

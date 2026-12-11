@@ -2,10 +2,10 @@ package com.itxinfei.stock.proxy.config;
 
 import com.itxinfei.stock.common.service.lock.RedisLockService;
 import com.itxinfei.stock.common.utils.GlobalConstants;
-import org.springframework.boot.actuate.autoconfigure.jdbc.DataSourceHealthIndicatorAutoConfiguration;
+import org.springframework.boot.jdbc.autoconfigure.health.DataSourceHealthContributorAutoConfiguration;
 import org.springframework.boot.autoconfigure.EnableAutoConfiguration;
-import org.springframework.boot.autoconfigure.jdbc.DataSourceAutoConfiguration;
-import org.springframework.boot.autoconfigure.orm.jpa.HibernateJpaAutoConfiguration;
+import org.springframework.boot.jdbc.autoconfigure.DataSourceAutoConfiguration;
+import org.springframework.boot.hibernate.autoconfigure.HibernateJpaAutoConfiguration;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 import org.springframework.data.redis.connection.RedisConnectionFactory;
@@ -21,7 +21,7 @@ import org.springframework.integration.redis.util.RedisLockRegistry;
  */
 @Configuration
 @EnableAutoConfiguration(exclude = {DataSourceAutoConfiguration.class,
-        DataSourceHealthIndicatorAutoConfiguration.class, HibernateJpaAutoConfiguration.class})
+        DataSourceHealthContributorAutoConfiguration.class, HibernateJpaAutoConfiguration.class})
 public class SystemGlobalConfiguration {
 
     /**

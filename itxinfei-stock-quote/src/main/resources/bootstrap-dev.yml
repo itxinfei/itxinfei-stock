@@ -12,14 +12,14 @@ spring:
     # RocketMQ 服务端配置
     stream:
       bindings:
-        quote:
+        quote-out-0:
           content-type: application/json
           destination: stock-quote
       rocketmq:
         binder:
           name-server: 10.10.20.15:9876
         bindings:
-          quote:
+          quote-out-0:
             producer:
               group: binder-group
               sync: true

@@ -12,8 +12,10 @@ spring:
 
     # RocketMq 消费端配置
     stream:
+      function:
+        definition: quote
       bindings:
-        quote:
+        quote-in-0:
           consumer:
             # 并发数
             concurrency: 10
@@ -26,7 +28,7 @@ spring:
         binder:
           name-server: 10.10.20.15:9876
         bindings:
-          quote:
+          quote-in-0:
             consumer:
               orderly: true
 

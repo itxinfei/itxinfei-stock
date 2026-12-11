@@ -11,8 +11,10 @@ spring:
         server-addr: 127.0.0.1:8848
     # RocketMq 消费端配置
     stream:
+      function:
+        definition: quote
       bindings:
-        quote:
+        quote-in-0:
           consumer:
             concurrency: 10
             maxAttempts: 1
@@ -23,7 +25,7 @@ spring:
         binder:
           name-server: 10.10.20.15:9876
         bindings:
-          quote:
+          quote-in-0:
             consumer:
               orderly: true
 

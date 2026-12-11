@@ -15,8 +15,10 @@ spring:
         tx-service-group: stock_trade_group
     # RocketMq 消费端配置
     stream:
+      function:
+        definition: quote
       bindings:
-        quote:
+        quote-in-0:
           consumer:
             concurrency: 10
             maxAttempts: 1
@@ -27,7 +29,7 @@ spring:
         binder:
           name-server: 172.16.0.125:9876
         bindings:
-          quote:
+          quote-in-0:
             consumer:
               orderly: true
 

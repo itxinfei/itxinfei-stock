@@ -1,8 +1,14 @@
+/*
+ * 作者：心飞为你飞
+ * 主页：https://gitee.com/itxinfei
+ * 仓库：https://github.com/itxinfei/itxinfei-stock
+ * 描述：行情推送生产者，使用 StreamBridge 替代已移除的注解式 @Output 绑定
+ */
 package com.itxinfei.stock.quote.mq;
 
-import com.itxinfei.stock.quote.config.RocketMqProduceConfiguration;
 import org.apache.rocketmq.common.message.MessageConst;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.cloud.stream.function.StreamBridge;
 import org.springframework.messaging.Message;
 import org.springframework.messaging.MessageHeaders;
 import org.springframework.messaging.support.MessageBuilder;
@@ -19,8 +25,13 @@ import org.springframework.util.MimeTypeUtils;
 @Service
 public class QuoteSender {
 
+    /**
+     * 绑定名，对应配置 spring.cloud.stream.bindings.quote-out-0
+     */
+    private static final String OUTPUT_BINDING = "quote-out-0";
+
     @Autowired
-    private RocketMqProduceConfiguration.QueueSource source;
+    private StreamBridge streamBridge;
 
     /**
      * 发送对象消息, 附带TAG标记信息
@@ -34,7 +45,7 @@ public class QuoteSender {
                 .setHeader(MessageConst.PROPERTY_TAGS, tag)
                 .setHeader(MessageHeaders.CONTENT_TYPE, MimeTypeUtils.APPLICATION_JSON)
                 .build();
-        source.quoteQueue().send(message);
+        streamBridge.send(OUTPUT_BINDING, message);
     }
 
     /**
@@ -47,6 +58,6 @@ public class QuoteSender {
         Message message = MessageBuilder.withPayload(msg)
                 .setHeader(MessageHeaders.CONTENT_TYPE, MimeTypeUtils.APPLICATION_JSON)
                 .build();
-        source.quoteQueue().send(message);
+        streamBridge.send(OUTPUT_BINDING, message);
     }
 }

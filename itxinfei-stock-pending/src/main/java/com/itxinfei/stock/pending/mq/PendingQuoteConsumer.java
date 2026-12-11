@@ -10,9 +10,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.cache.Cache;
 import org.springframework.cache.CacheManager;
-import org.springframework.cloud.stream.annotation.StreamListener;
 import org.springframework.core.task.TaskExecutor;
-import org.springframework.messaging.handler.annotation.Payload;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
@@ -60,9 +58,7 @@ public class PendingQuoteConsumer {
      *  挂单队列的锁控制, 避免并发产生的数据不一致问题
      */
     public static Map<Long, Long> lockKeys = new ConcurrentHashMap<Long, Long>();
-
-    @StreamListener("quote")
-    public void receiveInput1(@Payload TradeStockQuoteLast quoteLastMsg) {
+    public void receiveInput1(TradeStockQuoteLast quoteLastMsg) {
         log.info("Process in PendingQuoteConsumer.receiveInput1 method, quoteLastMsg: " + quoteLastMsg);
         taskExecutor.execute(() -> {
             // 为了提升处理性能, 加入线程池处理, 但同时也要保障线程安全(操作修改缓存)

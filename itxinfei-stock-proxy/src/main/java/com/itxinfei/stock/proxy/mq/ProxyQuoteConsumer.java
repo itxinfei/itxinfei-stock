@@ -8,12 +8,8 @@ import com.itxinfei.stock.struct.netty.trade.StockHeadProto;
 import com.itxinfei.stock.struct.netty.trade.StockQuoteProto;
 import lombok.extern.log4j.Log4j2;
 import org.springframework.beans.BeanUtils;
-import org.springframework.cloud.stream.annotation.StreamListener;
-import org.springframework.http.ResponseEntity;
-import org.springframework.messaging.handler.annotation.Payload;
 import org.springframework.stereotype.Service;
 
-import javax.xml.ws.Response;
 
 /**
  * <p>Description: </p>
@@ -30,9 +26,7 @@ public class ProxyQuoteConsumer {
      * 行情数据包自增ID(主要校验消息的连续性, 同时作为消息的唯一标识)
      */
     private Long seqId = 1l;
-
-    @StreamListener("quote")
-    public void receiveInput(@Payload TradeStockQuoteLast receiveMsg) {
+    public void receiveInput(TradeStockQuoteLast receiveMsg) {
         log.info("Process in ProxyQuoteConsumer.receiveInput method, receiveMsg : " + receiveMsg);
         // 1. 生成消息的序列ID( 在实际生产环境当中, 消息序列ID保持唯一性, 便于追踪, 维护和排查消息)
         long stockSeqId = seqId ++ ;

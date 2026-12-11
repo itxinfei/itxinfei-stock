@@ -10,7 +10,6 @@ import com.itxinfei.stock.entity.trade.TradeOrder;
 import com.itxinfei.stock.struct.grpc.trade.*;
 import com.itxinfei.stock.struct.netty.trade.PlaceOrderResp;
 import io.grpc.stub.StreamObserver;
-import javafx.application.Application;
 import lombok.extern.log4j.Log4j2;
 import net.devh.boot.grpc.client.inject.GrpcClient;
 import net.devh.boot.grpc.server.service.GrpcService;

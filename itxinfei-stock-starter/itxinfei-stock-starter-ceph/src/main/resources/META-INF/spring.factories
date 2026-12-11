@@ -1,2 +1,2 @@
 org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
-com.itxinfei.stock.stock.starter.ceph.AutoCephSwiftConfiguration
+com.itxinfei.stock.starter.ceph.AutoCephSwiftConfiguration

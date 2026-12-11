@@ -1,9 +1,9 @@
 package com.itxinfei.stock.admin.user.service.impl;
 
-import com.itxinfei.stock.stock.common.exception.BusinessException;
-import com.itxinfei.stock.stock.common.exception.ComponentException;
-import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.stock.stock.entity.user.*;
+import com.itxinfei.stock.common.exception.BusinessException;
+import com.itxinfei.stock.common.exception.ComponentException;
+import com.itxinfei.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.entity.user.*;
 import com.itxinfei.stock.admin.user.repository.AuthorityRoleMenuRepository;
 import com.itxinfei.stock.admin.user.repository.AuthorityRoleOperationRepository;
 import com.itxinfei.stock.admin.user.repository.AuthorityRoleRepository;

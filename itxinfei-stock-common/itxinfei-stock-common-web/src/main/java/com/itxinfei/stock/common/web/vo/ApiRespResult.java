@@ -1,7 +1,7 @@
 package com.itxinfei.stock.common.web.vo;
 
-import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.stock.stock.common.exception.constants.IErrorCodeEnum;
+import com.itxinfei.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.common.exception.constants.IErrorCodeEnum;
 
 import java.io.Serializable;
 

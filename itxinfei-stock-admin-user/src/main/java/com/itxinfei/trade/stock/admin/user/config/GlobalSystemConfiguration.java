@@ -11,8 +11,8 @@ import org.springframework.cache.Cache;
 import org.springframework.cache.CacheManager;
 import org.springframework.context.annotation.Configuration;
 
-import com.itxinfei.stock.stock.common.utils.GlobalConstants;
-import com.itxinfei.stock.stock.entity.user.AuthorityNoLimitUri;
+import com.itxinfei.stock.common.utils.GlobalConstants;
+import com.itxinfei.stock.entity.user.AuthorityNoLimitUri;
 import com.itxinfei.stock.admin.user.repository.AuthorityNoLimitUriRepository;
 
 import lombok.extern.log4j.Log4j2;

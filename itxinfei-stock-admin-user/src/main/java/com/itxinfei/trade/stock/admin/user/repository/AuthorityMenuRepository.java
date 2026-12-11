@@ -1,7 +1,7 @@
 package com.itxinfei.stock.admin.user.repository;
 
-import com.itxinfei.stock.stock.entity.user.AuthorityMenu;
-import com.itxinfei.stock.stock.entity.user.QAuthorityMenu;
+import com.itxinfei.stock.entity.user.AuthorityMenu;
+import com.itxinfei.stock.entity.user.QAuthorityMenu;
 import com.querydsl.core.types.dsl.StringExpression;
 import io.swagger.annotations.ApiImplicitParam;
 import io.swagger.annotations.ApiImplicitParams;

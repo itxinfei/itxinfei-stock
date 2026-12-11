@@ -8,7 +8,7 @@ import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
-import com.itxinfei.stock.stock.entity.user.AuthorityNoLimitUri;
+import com.itxinfei.stock.entity.user.AuthorityNoLimitUri;
 
 /**
  * <p>Description: </p>

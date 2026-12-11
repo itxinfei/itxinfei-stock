@@ -12,8 +12,8 @@ import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
 
-import com.itxinfei.stock.stock.entity.product.QTradeStock;
-import com.itxinfei.stock.stock.entity.product.TradeStock;
+import com.itxinfei.stock.entity.product.QTradeStock;
+import com.itxinfei.stock.entity.product.TradeStock;
 import com.querydsl.core.types.dsl.StringExpression;
 
 import io.swagger.annotations.ApiImplicitParam;

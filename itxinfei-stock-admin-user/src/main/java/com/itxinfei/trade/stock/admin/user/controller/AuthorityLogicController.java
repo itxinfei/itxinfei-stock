@@ -1,6 +1,6 @@
 package com.itxinfei.stock.admin.user.controller;
 
-import com.itxinfei.stock.stock.entity.user.AuthorityUserRole;
+import com.itxinfei.stock.entity.user.AuthorityUserRole;
 import com.itxinfei.stock.common.web.vo.ApiRespResult;
 import com.itxinfei.stock.admin.user.service.IAuthorityLogicService;
 import io.swagger.annotations.ApiOperation;

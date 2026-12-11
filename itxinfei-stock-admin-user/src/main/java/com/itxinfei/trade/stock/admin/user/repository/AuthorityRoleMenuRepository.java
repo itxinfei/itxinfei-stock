@@ -1,6 +1,6 @@
 package com.itxinfei.stock.admin.user.repository;
 
-import com.itxinfei.stock.stock.entity.user.AuthorityRoleMenu;
+import com.itxinfei.stock.entity.user.AuthorityRoleMenu;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;

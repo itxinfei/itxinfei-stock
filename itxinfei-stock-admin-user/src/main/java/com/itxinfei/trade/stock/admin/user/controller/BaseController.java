@@ -10,9 +10,9 @@ import lombok.extern.log4j.Log4j2;
 import org.springframework.web.context.request.RequestContextHolder;
 import org.springframework.web.context.request.ServletRequestAttributes;
 
-import com.itxinfei.stock.stock.common.exception.ComponentException;
-import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.stock.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.common.exception.ComponentException;
+import com.itxinfei.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.entity.user.AuthorityUser;
 
 /**
  * <p>Description: </p>

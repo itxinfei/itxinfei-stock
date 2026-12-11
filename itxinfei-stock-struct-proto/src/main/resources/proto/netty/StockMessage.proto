@@ -4,7 +4,7 @@ option java_multiple_files = true;
 
 import "StockHead.proto";
 import "StockQuote.proto";
-option java_package = "com.itxinfei.stock.stock.struct.netty.trade";
+option java_package = "com.itxinfei.stock.struct.netty.trade";
 option java_outer_classname = "StockMessageProto";
 
 // 请求消息

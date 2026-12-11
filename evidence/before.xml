@@ -8,12 +8,12 @@
 <projects>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:itxinfei-stock:pom:1.0.0'     -->
+  <!-- Effective POM for project 'com.itxinfei.trade:itxinfei-stock:pom:1.0.0'     -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -5308,17 +5308,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-starter:pom:1.0.0'                       -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-starter:pom:1.0.0'                       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-starter</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -10600,17 +10600,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-starter-swagger:jar:1.0.0'               -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-starter-swagger:jar:1.0.0'               -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-starter</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-starter-swagger</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -15995,17 +15995,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-gateway:jar:1.0.0'                       -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-gateway:jar:1.0.0'                       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-gateway</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -20964,7 +20964,7 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-swagger</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -21382,17 +21382,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common:pom:1.0.0'                        -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common:pom:1.0.0'                        -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -26669,17 +26669,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common-dao:jar:1.0.0'                    -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common-dao:jar:1.0.0'                    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-common</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common-dao</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -32064,17 +32064,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-entity:jar:1.0.0'                        -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-entity:jar:1.0.0'                        -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-entity</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -37457,17 +37457,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common-utils:jar:1.0.0'                  -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common-utils:jar:1.0.0'                  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-common</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common-utils</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -42834,17 +42834,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common-web:jar:1.0.0'                    -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common-web:jar:1.0.0'                    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-common</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common-web</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -47785,7 +47785,7 @@
     </dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -48199,17 +48199,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common-system:jar:1.0.0'                 -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common-system:jar:1.0.0'                 -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-common</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common-system</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -53150,7 +53150,7 @@
     </dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -53558,17 +53558,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-starter-ceph:jar:1.0.0'                  -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-starter-ceph:jar:1.0.0'                  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-starter</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-starter-ceph</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -58935,17 +58935,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-user:jar:1.0.0'                          -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-user:jar:1.0.0'                          -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-user</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -63905,31 +63905,31 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-web</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-system</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -63995,7 +63995,7 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-ceph</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -64465,17 +64465,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-common-service:jar:1.0.0'                -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-common-service:jar:1.0.0'                -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-common</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-common-service</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -69422,7 +69422,7 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -69842,17 +69842,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-oauth:jar:1.0.0'                         -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-oauth:jar:1.0.0'                         -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-oauth</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -74829,13 +74829,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -75318,17 +75318,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-starter-oauth2:jar:1.0.0'                -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-starter-oauth2:jar:1.0.0'                -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-starter</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-starter-oauth2</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -80695,17 +80695,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-starter-grpc:jar:1.0.0'                  -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-starter-grpc:jar:1.0.0'                  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock-starter</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-starter-grpc</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -86072,17 +86072,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-admin-user:jar:1.0.0'                    -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-admin-user:jar:1.0.0'                    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-admin-user</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -91066,25 +91066,25 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-web</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-swagger</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -91566,17 +91566,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-struct-proto:jar:1.0.0'                  -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-struct-proto:jar:1.0.0'                  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-struct-proto</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -96949,17 +96949,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-quote:jar:1.0.0'                         -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-quote:jar:1.0.0'                         -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-quote</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -101913,19 +101913,19 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -101955,19 +101955,19 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-service</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -102431,17 +102431,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-proxy:jar:1.0.0'                         -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-proxy:jar:1.0.0'                         -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-proxy</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -107395,19 +107395,19 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -107431,13 +107431,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -107449,7 +107449,7 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-service</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -107913,17 +107913,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-deal:jar:1.0.0'                          -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-deal:jar:1.0.0'                          -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-deal</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -112878,19 +112878,19 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -112914,13 +112914,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -113393,17 +113393,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-pending:jar:1.0.0'                       -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-pending:jar:1.0.0'                       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-pending</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -118358,19 +118358,19 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -118394,13 +118394,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -118873,17 +118873,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-position:jar:1.0.0'                      -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-position:jar:1.0.0'                      -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-position</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -123837,25 +123837,25 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-service</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -123879,13 +123879,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -124349,17 +124349,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-finance:jar:1.0.0'                       -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-finance:jar:1.0.0'                       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-finance</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -129314,25 +129314,25 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-service</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -129356,13 +129356,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -129835,17 +129835,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:itxinfei-stock-task:jar:1.0.0'                          -->
+  <!-- 'com.itxinfei.trade:itxinfei-stock-task:jar:1.0.0'                          -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>itxinfei-stock-task</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -134805,25 +134805,25 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-dao</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-service</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-common-utils</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-entity</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -134841,13 +134841,13 @@
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-struct-proto</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
       </dependency>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>itxinfei-stock-starter-grpc</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -135317,17 +135317,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:mybatis-generator:jar:1.0.0'                         -->
+  <!-- 'com.itxinfei.trade:mybatis-generator:jar:1.0.0'                         -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>mybatis-generator</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -140708,17 +140708,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:cat-demo:pom:1.0.0'        -->
+  <!-- Effective POM for project 'com.itxinfei.trade:cat-demo:pom:1.0.0'        -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>cat-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -146018,17 +146018,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:cat-demo-gateway:jar:1.0.0'                          -->
+  <!-- 'com.itxinfei.trade:cat-demo-gateway:jar:1.0.0'                          -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>cat-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>cat-demo-gateway</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -151406,17 +151406,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:cat-demo-order:jar:1.0.0'  -->
+  <!-- Effective POM for project 'com.itxinfei.trade:cat-demo-order:jar:1.0.0'  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>cat-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>cat-demo-order</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -156795,17 +156795,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:cat-demo-account:jar:1.0.0'                          -->
+  <!-- 'com.itxinfei.trade:cat-demo-account:jar:1.0.0'                          -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>cat-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>cat-demo-account</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -162183,17 +162183,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:cat-demo-stock:jar:1.0.0'  -->
+  <!-- Effective POM for project 'com.itxinfei.trade:cat-demo-stock:jar:1.0.0'  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>cat-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>cat-demo-stock</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -167571,17 +167571,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:hateoas-demo:pom:1.0.0'    -->
+  <!-- Effective POM for project 'com.itxinfei.trade:hateoas-demo:pom:1.0.0'    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>hateoas-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -172902,17 +172902,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:hateoas-order:jar:1.0.0'   -->
+  <!-- Effective POM for project 'com.itxinfei.trade:hateoas-order:jar:1.0.0'   -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>hateoas-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>hateoas-order</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -178314,17 +178314,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:hateoas-stocks:jar:1.0.0'  -->
+  <!-- Effective POM for project 'com.itxinfei.trade:hateoas-stocks:jar:1.0.0'  -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>hateoas-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>hateoas-stocks</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -183714,17 +183714,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:grpc-demo:pom:1.0.0'       -->
+  <!-- Effective POM for project 'com.itxinfei.trade:grpc-demo:pom:1.0.0'       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>grpc-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -189010,17 +189010,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:grpc-lib:jar:1.0.0'        -->
+  <!-- Effective POM for project 'com.itxinfei.trade:grpc-lib:jar:1.0.0'        -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>grpc-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>grpc-lib</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -194404,17 +194404,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:grpc-server:jar:1.0.0'     -->
+  <!-- Effective POM for project 'com.itxinfei.trade:grpc-server:jar:1.0.0'     -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>grpc-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>grpc-server</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -199355,7 +199355,7 @@
     </dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>grpc-lib</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -199774,17 +199774,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:grpc-client:jar:1.0.0'     -->
+  <!-- Effective POM for project 'com.itxinfei.trade:grpc-client:jar:1.0.0'     -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>grpc-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>grpc-client</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -204725,7 +204725,7 @@
     </dependencyManagement>
     <dependencies>
       <dependency>
-        <groupId>com.itcast.trade</groupId>
+        <groupId>com.itxinfei.trade</groupId>
         <artifactId>grpc-lib</artifactId>
         <version>1.0.0</version>
         <scope>compile</scope>
@@ -205150,17 +205150,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:seata-demo:jar:1.0.0'      -->
+  <!-- Effective POM for project 'com.itxinfei.trade:seata-demo:jar:1.0.0'      -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>seata-demo</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -210532,17 +210532,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:nacos-demo:pom:1.0.0'      -->
+  <!-- Effective POM for project 'com.itxinfei.trade:nacos-demo:pom:1.0.0'      -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>nacos-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -215828,17 +215828,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:nacos-config-demo:jar:1.0.0'                         -->
+  <!-- 'com.itxinfei.trade:nacos-config-demo:jar:1.0.0'                         -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>nacos-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>nacos-config-demo</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -221199,17 +221199,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:nacos-discovery-demo:pom:1.0.0'                      -->
+  <!-- 'com.itxinfei.trade:nacos-discovery-demo:pom:1.0.0'                      -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>nacos-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>nacos-discovery-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -226495,17 +226495,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:nacos-discovery-server:jar:1.0.0'                    -->
+  <!-- 'com.itxinfei.trade:nacos-discovery-server:jar:1.0.0'                    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>nacos-discovery-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>nacos-discovery-server</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -231860,17 +231860,17 @@
   <!-- ====================================================================== -->
   <!--                                                                        -->
   <!-- Effective POM for project                                              -->
-  <!-- 'com.itcast.trade:nacos-discovery-client:jar:1.0.0'                    -->
+  <!-- 'com.itxinfei.trade:nacos-discovery-client:jar:1.0.0'                    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>nacos-discovery-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>nacos-discovery-client</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -237224,17 +237224,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:ceph-demo:jar:1.0.0'       -->
+  <!-- Effective POM for project 'com.itxinfei.trade:ceph-demo:jar:1.0.0'       -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>ceph-demo</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -242612,17 +242612,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:netty-demo:pom:1.0.0'      -->
+  <!-- Effective POM for project 'com.itxinfei.trade:netty-demo:pom:1.0.0'      -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>itxinfei-stock</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>netty-demo</artifactId>
     <version>1.0.0</version>
     <packaging>pom</packaging>
@@ -247901,17 +247901,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:netty-server:jar:1.0.0'    -->
+  <!-- Effective POM for project 'com.itxinfei.trade:netty-server:jar:1.0.0'    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>netty-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>netty-server</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>
@@ -253259,17 +253259,17 @@
   </project>
   <!-- ====================================================================== -->
   <!--                                                                        -->
-  <!-- Effective POM for project 'com.itcast.trade:netty-client:jar:1.0.0'    -->
+  <!-- Effective POM for project 'com.itxinfei.trade:netty-client:jar:1.0.0'    -->
   <!--                                                                        -->
   <!-- ====================================================================== -->
   <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-      <groupId>com.itcast.trade</groupId>
+      <groupId>com.itxinfei.trade</groupId>
       <artifactId>netty-demo</artifactId>
       <version>1.0.0</version>
     </parent>
-    <groupId>com.itcast.trade</groupId>
+    <groupId>com.itxinfei.trade</groupId>
     <artifactId>netty-client</artifactId>
     <version>1.0.0</version>
     <description>智牛股</description>

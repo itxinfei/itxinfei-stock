@@ -23,7 +23,7 @@
       </form>
     </div>
     <footer>
-      <p>support by: itcast</p>
+      <p>support by: itxinfei</p>
     </footer>
   </body>
 </html>

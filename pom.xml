@@ -11,23 +11,23 @@
     <description>智牛股</description>
 
     <modules>
-        <module>bulls-stock-gateway</module>
-        <module>bulls-stock-user</module>
-        <module>bulls-stock-common</module>
-        <module>bulls-stock-entity</module>
+        <module>itxinfei-stock-gateway</module>
+        <module>itxinfei-stock-user</module>
+        <module>itxinfei-stock-common</module>
+        <module>itxinfei-stock-entity</module>
         <!-- OAuth2 授权服务器：spring-security-oauth2 已停维护，迁移方案（Spring Authorization Server 或 sa-token）待用户定版
-        <module>bulls-trade-oauth</module>
+        <module>itxinfei-stock-oauth</module>
         -->
-        <module>bulls-stock-starter</module>
-        <module>bulls-stock-admin-user</module>
-        <module>bulls-stock-quote</module>
-        <module>bulls-stock-proxy</module>
-        <module>bulls-stock-struct-proto</module>
-        <module>bulls-stock-deal</module>
-        <module>bulls-stock-pending</module>
-        <module>bulls-stock-position</module>
-        <module>bulls-stock-finance</module>
-        <module>bulls-stock-task</module>
+        <module>itxinfei-stock-starter</module>
+        <module>itxinfei-stock-admin-user</module>
+        <module>itxinfei-stock-quote</module>
+        <module>itxinfei-stock-proxy</module>
+        <module>itxinfei-stock-struct-proto</module>
+        <module>itxinfei-stock-deal</module>
+        <module>itxinfei-stock-pending</module>
+        <module>itxinfei-stock-position</module>
+        <module>itxinfei-stock-finance</module>
+        <module>itxinfei-stock-task</module>
         <!-- demo 学习模块：Boot 4 不兼容，移出 reactor 后续单独处理
         <module>mybatis-generator</module>
         <module>cat-demo</module>

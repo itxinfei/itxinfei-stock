@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <artifactId>itxinfei-stock-common</artifactId>
+        <groupId>com.itxinfei.trade</groupId>
+        <version>1.0.0</version>
+    </parent>
+    <modelVersion>4.0.0</modelVersion>
+
+    <artifactId>itxinfei-stock-common-web</artifactId>
+    <dependencies>
+        <!-- 公用的工具依赖组件 -->
+        <dependency>
+            <groupId>com.itxinfei.trade</groupId>
+            <artifactId>itxinfei-stock-common-utils</artifactId>
+            <version>${project.stock.version}</version>
+        </dependency>
+        <!-- 自动化校验（Boot 4 BOM 管理，jakarta 版） -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-validation</artifactId>
+        </dependency>
+    </dependencies>
+</project>

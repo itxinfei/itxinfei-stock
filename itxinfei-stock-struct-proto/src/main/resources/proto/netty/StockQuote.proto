@@ -1,6 +1,6 @@
 syntax = "proto3";
 
-option java_package = "com.itxinfei.bulls.stock.struct.netty.trade";
+option java_package = "com.itxinfei.stock.stock.struct.netty.trade";
 option java_outer_classname = "StockQuoteProto";
 
 

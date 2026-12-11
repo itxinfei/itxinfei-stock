@@ -392,7 +392,7 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
 3. 工程搭建
    引入目前最新版本的[Spring Cloud Alibaba](https://github.com/alibaba/spring-cloud-alibaba)， 基于Spring Cloud Finchley版本封装。
 + 创建父级工程
-  创建bulls-stock父级MAVEN工程。POM依赖：
+  创建itxinfei-stock父级MAVEN工程。POM依赖：
   
   ```xml
     <!-- 自定义属性， 统一管理版本 -->

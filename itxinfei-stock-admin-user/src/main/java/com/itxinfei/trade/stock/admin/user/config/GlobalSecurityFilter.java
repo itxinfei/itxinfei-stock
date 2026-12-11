@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.config;
+package com.itxinfei.stock.admin.user.config;
 
 import java.io.IOException;
 import java.io.PrintWriter;
@@ -12,9 +12,9 @@ import jakarta.servlet.*;
 import jakarta.servlet.annotation.WebFilter;
 import jakarta.servlet.http.HttpServletRequest;
 
-import com.itxinfei.bulls.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.bulls.stock.common.utils.GlobalConstants;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.stock.common.utils.GlobalConstants;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
 import org.apache.commons.lang3.StringUtils;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.cache.Cache;

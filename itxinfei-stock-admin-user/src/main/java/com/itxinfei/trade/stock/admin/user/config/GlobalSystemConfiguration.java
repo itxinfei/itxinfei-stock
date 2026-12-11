@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.config;
+package com.itxinfei.stock.admin.user.config;
 
 import java.util.List;
 import java.util.Set;
@@ -11,9 +11,9 @@ import org.springframework.cache.Cache;
 import org.springframework.cache.CacheManager;
 import org.springframework.context.annotation.Configuration;
 
-import com.itxinfei.bulls.stock.common.utils.GlobalConstants;
-import com.itxinfei.bulls.stock.entity.user.AuthorityNoLimitUri;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityNoLimitUriRepository;
+import com.itxinfei.stock.stock.common.utils.GlobalConstants;
+import com.itxinfei.stock.stock.entity.user.AuthorityNoLimitUri;
+import com.itxinfei.stock.admin.user.repository.AuthorityNoLimitUriRepository;
 
 import lombok.extern.log4j.Log4j2;
 

@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.controller;
+package com.itxinfei.stock.admin.user.controller;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Size;
@@ -10,10 +10,10 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.itxinfei.bulls.stock.common.exception.ComponentException;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.common.exception.ComponentException;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
 import com.itxinfei.stock.common.web.vo.ApiRespResult;
-import com.itxinfei.trade.stock.admin.user.service.IAuthorityUserService;
+import com.itxinfei.stock.admin.user.service.IAuthorityUserService;
 
 import io.swagger.annotations.Api;
 import io.swagger.annotations.ApiImplicitParam;

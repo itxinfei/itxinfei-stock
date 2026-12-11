@@ -1,6 +1,6 @@
-package com.itxinfei.trade.stock.admin.user.repository;
+package com.itxinfei.stock.admin.user.repository;
 
-import com.itxinfei.bulls.stock.entity.user.AuthorityUserRole;
+import com.itxinfei.stock.stock.entity.user.AuthorityUserRole;
 import io.swagger.annotations.ApiImplicitParam;
 import io.swagger.annotations.ApiImplicitParams;
 import io.swagger.annotations.ApiOperation;

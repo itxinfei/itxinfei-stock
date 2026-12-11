@@ -1,8 +1,8 @@
-package com.itxinfei.trade.stock.admin.user.controller;
+package com.itxinfei.stock.admin.user.controller;
 
-import com.itxinfei.bulls.stock.entity.user.AuthorityUserRole;
+import com.itxinfei.stock.stock.entity.user.AuthorityUserRole;
 import com.itxinfei.stock.common.web.vo.ApiRespResult;
-import com.itxinfei.trade.stock.admin.user.service.IAuthorityLogicService;
+import com.itxinfei.stock.admin.user.service.IAuthorityLogicService;
 import io.swagger.annotations.ApiOperation;
 import io.swagger.annotations.ApiParam;
 import lombok.extern.log4j.Log4j2;

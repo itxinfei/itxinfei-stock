@@ -1,9 +1,9 @@
-package com.itxinfei.trade.stock.admin.user.service;
+package com.itxinfei.stock.admin.user.service;
 
-import com.itxinfei.bulls.stock.common.exception.BusinessException;
-import com.itxinfei.bulls.stock.common.exception.ComponentException;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUserRole;
+import com.itxinfei.stock.stock.common.exception.BusinessException;
+import com.itxinfei.stock.stock.common.exception.ComponentException;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.entity.user.AuthorityUserRole;
 import org.springframework.transaction.annotation.Transactional;
 
 /**

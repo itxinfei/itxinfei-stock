@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.service.impl;
+package com.itxinfei.stock.admin.user.service.impl;
 
 import java.util.*;
 import java.util.stream.Collectors;
@@ -14,18 +14,18 @@ import org.springframework.cache.CacheManager;
 import org.springframework.data.jpa.domain.Specification;
 import org.springframework.stereotype.Service;
 
-import com.itxinfei.bulls.stock.common.encrypt.EncryptUtil;
-import com.itxinfei.bulls.stock.common.exception.ComponentException;
-import com.itxinfei.bulls.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.bulls.stock.common.utils.GlobalConstants;
-import com.itxinfei.bulls.stock.entity.user.AuthorityMenuOperation;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUserRole;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityMenuOperationRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityMenuRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityUserRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityUserRoleRepository;
-import com.itxinfei.trade.stock.admin.user.service.IAuthorityUserService;
+import com.itxinfei.stock.stock.common.encrypt.EncryptUtil;
+import com.itxinfei.stock.stock.common.exception.ComponentException;
+import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.stock.common.utils.GlobalConstants;
+import com.itxinfei.stock.stock.entity.user.AuthorityMenuOperation;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.entity.user.AuthorityUserRole;
+import com.itxinfei.stock.admin.user.repository.AuthorityMenuOperationRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityMenuRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityUserRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityUserRoleRepository;
+import com.itxinfei.stock.admin.user.service.IAuthorityUserService;
 
 /**
  * <p>Description: </p>

@@ -5,7 +5,7 @@
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.itxinfei.trade</groupId>
-    <artifactId>bulls-stock</artifactId>
+    <artifactId>itxinfei-stock</artifactId>
     <packaging>pom</packaging>
     <version>1.0.0</version>
     <description>智牛股</description>

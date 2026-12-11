@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.repository;
+package com.itxinfei.stock.admin.user.repository;
 
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.querydsl.QuerydslPredicateExecutor;
@@ -10,8 +10,8 @@ import org.springframework.data.rest.core.annotation.RepositoryRestResource;
 import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
 
-import com.itxinfei.bulls.stock.entity.product.QTradeStockCategory;
-import com.itxinfei.bulls.stock.entity.product.TradeStockCategory;
+import com.itxinfei.stock.stock.entity.product.QTradeStockCategory;
+import com.itxinfei.stock.stock.entity.product.TradeStockCategory;
 import com.querydsl.core.types.dsl.StringExpression;
 
 import io.swagger.annotations.ApiImplicitParam;

@@ -1,4 +1,4 @@
-package com.itxinfei.bulls.stock.entity.office;
+package com.itxinfei.stock.stock.entity.office;
 
 import java.io.Serializable;
 

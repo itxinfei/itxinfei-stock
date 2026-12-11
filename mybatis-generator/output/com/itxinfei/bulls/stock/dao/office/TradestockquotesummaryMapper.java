@@ -1,6 +1,6 @@
-package com.itxinfei.bulls.stock.dao.office;
+package com.itxinfei.stock.stock.dao.office;
 
-import com.itxinfei.bulls.stock.entity.office.Tradestockquotesummary;
+import com.itxinfei.stock.stock.entity.office.Tradestockquotesummary;
 
 public interface TradestockquotesummaryMapper {
     /**

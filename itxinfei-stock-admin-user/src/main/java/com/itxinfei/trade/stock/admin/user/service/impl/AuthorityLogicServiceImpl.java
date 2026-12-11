@@ -1,14 +1,14 @@
-package com.itxinfei.trade.stock.admin.user.service.impl;
+package com.itxinfei.stock.admin.user.service.impl;
 
-import com.itxinfei.bulls.stock.common.exception.BusinessException;
-import com.itxinfei.bulls.stock.common.exception.ComponentException;
-import com.itxinfei.bulls.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.bulls.stock.entity.user.*;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityRoleMenuRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityRoleOperationRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityRoleRepository;
-import com.itxinfei.trade.stock.admin.user.repository.AuthorityUserRoleRepository;
-import com.itxinfei.trade.stock.admin.user.service.IAuthorityLogicService;
+import com.itxinfei.stock.stock.common.exception.BusinessException;
+import com.itxinfei.stock.stock.common.exception.ComponentException;
+import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.stock.entity.user.*;
+import com.itxinfei.stock.admin.user.repository.AuthorityRoleMenuRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityRoleOperationRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityRoleRepository;
+import com.itxinfei.stock.admin.user.repository.AuthorityUserRoleRepository;
+import com.itxinfei.stock.admin.user.service.IAuthorityLogicService;
 import lombok.extern.log4j.Log4j2;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;

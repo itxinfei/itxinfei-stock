@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.repository;
+package com.itxinfei.stock.admin.user.repository;
 
 import java.util.List;
 
@@ -8,7 +8,7 @@ import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.stereotype.Repository;
 
-import com.itxinfei.bulls.stock.entity.user.AuthorityNoLimitUri;
+import com.itxinfei.stock.stock.entity.user.AuthorityNoLimitUri;
 
 /**
  * <p>Description: </p>

@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.controller;
+package com.itxinfei.stock.admin.user.controller;
 
 import java.net.InetAddress;
 import java.net.UnknownHostException;
@@ -10,9 +10,9 @@ import lombok.extern.log4j.Log4j2;
 import org.springframework.web.context.request.RequestContextHolder;
 import org.springframework.web.context.request.ServletRequestAttributes;
 
-import com.itxinfei.bulls.stock.common.exception.ComponentException;
-import com.itxinfei.bulls.stock.common.exception.constants.ApplicationErrorCodeEnum;
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.common.exception.ComponentException;
+import com.itxinfei.stock.stock.common.exception.constants.ApplicationErrorCodeEnum;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
 
 /**
  * <p>Description: </p>

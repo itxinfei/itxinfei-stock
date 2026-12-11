@@ -1,4 +1,4 @@
-# Zhiniu Stocks (bulls-stock)
+# Zhiniu Stocks (itxinfei-stock)
 
 [中文](README.md) · English
 

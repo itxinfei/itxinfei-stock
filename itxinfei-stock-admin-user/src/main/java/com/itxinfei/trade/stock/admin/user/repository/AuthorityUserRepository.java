@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.repository;
+package com.itxinfei.stock.admin.user.repository;
 
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Modifying;
@@ -10,7 +10,7 @@ import org.springframework.data.repository.CrudRepository;
 import org.springframework.data.repository.PagingAndSortingRepository;
 import org.springframework.transaction.annotation.Transactional;
 
-import com.itxinfei.bulls.stock.entity.user.AuthorityUser;
+import com.itxinfei.stock.stock.entity.user.AuthorityUser;
 
 /**
  * <p>Description: </p>

@@ -23,16 +23,16 @@
         </javaTypeResolver>
 
 
-        <javaModelGenerator targetPackage="com.itxinfei.bulls.stock.entity" targetProject="mybatis-generator/output">
+        <javaModelGenerator targetPackage="com.itxinfei.stock.stock.entity" targetProject="mybatis-generator/output">
             <property name="enableSubPackages" value="true" />
             <property name="trimStrings" value="true" />
         </javaModelGenerator>
 
-        <sqlMapGenerator targetPackage="com.itxinfei.bulls.stock.dao"  targetProject="mybatis-generator/output">
+        <sqlMapGenerator targetPackage="com.itxinfei.stock.stock.dao"  targetProject="mybatis-generator/output">
             <property name="enableSubPackages" value="true" />
         </sqlMapGenerator>
 
-        <javaClientGenerator type="XMLMAPPER" targetPackage="com.itxinfei.bulls.stock.dao"  targetProject="mybatis-generator/output">
+        <javaClientGenerator type="XMLMAPPER" targetPackage="com.itxinfei.stock.stock.dao"  targetProject="mybatis-generator/output">
             <property name="enableSubPackages" value="true" />
         </javaClientGenerator>
 

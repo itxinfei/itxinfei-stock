@@ -1,4 +1,4 @@
-package com.itxinfei.trade.stock.admin.user.startup;
+package com.itxinfei.stock.admin.user.startup;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

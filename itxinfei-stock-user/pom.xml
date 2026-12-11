@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>itxinfei-stock</artifactId>
-        <groupId>com.itxinfei.trade</groupId>
+        <groupId>com.itxinfei.stock</groupId>
         <version>1.0.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -30,31 +30,31 @@
         </dependency>
         <!-- 公用数据层组件 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-common-dao</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
         <!-- 公用实体层依赖 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-entity</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
         <!-- 公用WEB层依赖 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-common-web</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
         <!-- 公用系统层依赖 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-common-system</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
         <!-- 公用的工具依赖 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-common-utils</artifactId>
             <version>${project.stock.version}</version>
         </dependency>
@@ -100,7 +100,7 @@
         <!-- 自动化校验：统一由 spring-boot-starter-validation（Boot 4 BOM 管理 9.x）提供 -->
         <!--Ceph 自动化装配的组件依赖 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-starter-ceph</artifactId>
             <version>${project.stock.version}</version>
         </dependency>

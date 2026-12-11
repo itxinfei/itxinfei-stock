@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <parent>
         <artifactId>itxinfei-stock-common</artifactId>
-        <groupId>com.itxinfei.trade</groupId>
+        <groupId>com.itxinfei.stock</groupId>
         <version>1.0.0</version>
     </parent>
     <modelVersion>4.0.0</modelVersion>
@@ -13,7 +13,7 @@
     <dependencies>
         <!-- 公用的工具依赖组件 -->
         <dependency>
-            <groupId>com.itxinfei.trade</groupId>
+            <groupId>com.itxinfei.stock</groupId>
             <artifactId>itxinfei-stock-common-utils</artifactId>
             <version>${project.stock.version}</version>
         </dependency>

@@ -101,9 +101,9 @@ security:
 #mybatis 配置
 mybatis:
   mapper-locations:
-    - classpath:com/itxinfei/trade/bulls/stock/user/dao/mapper/*.xml
-    - classpath:com/itxinfei/bulls/stock/common/system/dao/mapper/*Mapper.xml
 
+    - classpath:com/itxinfei/stock/user/dao/**/*.xml
+    - classpath:com/itxinfei/stock/common/system/dao/mapper/*Mapper.xml
 # ceph swift 认证信息配置
 ceph:
   username: cephtester:subtester

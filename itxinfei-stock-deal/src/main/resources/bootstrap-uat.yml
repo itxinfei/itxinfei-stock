@@ -114,5 +114,5 @@ mybatis:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
   mapper-locations:
-  - classpath:com/itxinfei/trade/stock/user/dao/mapper/*.xml
-  - classpath:com/itxinfei/stock/common/system/dao/mapper/*Mapper.xml
+    - classpath:com/itxinfei/stock/deal/dao/**/*.xml
+    - classpath:com/itxinfei/stock/common/system/dao/mapper/*Mapper.xml

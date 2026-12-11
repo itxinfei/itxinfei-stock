@@ -153,8 +153,9 @@ mybatis:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
   mapper-locations:
-  - classpath:com/itxinfei/bulls/stock/deal/dao/mapper/*.xml
 
+    - classpath:com/itxinfei/stock/deal/dao/**/*.xml
+    - classpath:com/itxinfei/stock/common/system/dao/mapper/*Mapper.xml
 # gRpc服务端配置
 grpc:
   server:

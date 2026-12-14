@@ -14,7 +14,7 @@ Design notes:
 
 The Chinese README is a 650-line course text organised by chapter, from project introduction through business background, requirements, architecture and technology comparison.
 
-Archived course practice — kept for reference, no longer updated.
+Actively maintained and upgraded with the unified baseline.
 
 ## License
 

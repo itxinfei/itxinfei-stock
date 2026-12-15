@@ -1,6 +1,48 @@
-# 心飞智投
+# 心飞智投（itxinfei-stock）
 
+<p>
+  <a href="https://gitee.com/itxinfei/itxinfei-stock/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/star.svg?theme=gvp" alt="star" /></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-stock/members"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/fork.svg?theme=gvp" alt="fork" /></a>
+</p>
 
+定位：一套对标 MT4/MT5 的金融交易平台工程，覆盖外汇、贵金属、期货、股票的注册开户、行情订阅、市价 / 委托下单、撤单与撮合交易核心链路，遵循 FIX 协议，采用 Spring Cloud 微服务架构。
+
+> 下方是项目完整技术讲义（第 1 章项目介绍、第 2 章工程规范与环境搭建），技术选型、架构设计、金融背景均在其中。
+
+### 痛点与解法
+
+| 你关心的 | 这套怎么解 |
+|---|---|
+| 金融交易平台要对接多种产品，规则各异 | 覆盖外汇 / 贵金属 / 期货 / 股票，对标 MT4/MT5，遵循 FIX 通用协议 |
+| 海量交易数据撑不住 | 服务无状态化 + 集群部署 + 水平扩展，RocketMQ 订阅分发 |
+| 下单与撮合的一致性 | Seata 分布式事务，OAuth2 统一认证鉴权 |
+| 微服务治理复杂 | Spring Cloud Alibaba + Sentinel 熔断限流 + CAT 全链路监控 |
+
+## 关键数字
+
+以下来自下方技术讲义，是工程结构与技术栈统计，不是性能压测数据：
+
+- **4 类产品**：外汇、贵金属、期货、股票；对标 **MT4 / MT5**，遵循 **FIX** 协议
+- **6+ 核心业务**：注册开户、行情订阅、市价下单、委托挂单、撤单、撮合交易
+- **10+ 技术组件**：Spring Boot / Cloud Alibaba、CAT、Sentinel、RocketMQ、Seata、OAuth2、Ceph、XXL-JOB、Netty / Protobuf / gRPC
+
+## 技术栈
+
+Spring Boot + Spring Cloud Alibaba + MyBatis，Spring Security OAuth2 统一鉴权，Sentinel 熔断限流，Seata 分布式事务，RocketMQ 消息分发，CAT 全链路监控，Ceph 分布式存储，XXL-JOB 调度，Netty + Protobuf + gRPC 高效通讯，Jenkins + Git + Maven + Docker 持续集成。
+
+## 启动命令
+
+后端为多模块 Maven 工程，模块划分与环境搭建见下方「第 2 章 工程规范与环境搭建」：
+
+```bash
+mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境搭建）
+# 起注册中心 / 配置中心 / 网关后，依次启动各业务服务
+```
+
+## 边界
+
+- 这是金融交易平台的课程学习 / 技术选型讲义工程，未附在线演示站，未做生产级压测与安全审计。
+- 文中技术对比与选型案例用于教学，接真实交易前请自行补齐合规、风控与资金安全验证。
 
 ### 第1章 项目介绍 
 

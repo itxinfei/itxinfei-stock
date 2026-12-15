@@ -1,5 +1,7 @@
 # 心飞智投（itxinfei-stock）
 
+> 官网：<https://itxinfei-stock.pages.dev/> ｜ 演示：<https://itxinfei-stock.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-stock> · <https://github.com/itxinfei/itxinfei-stock>
+
 <p>
   <a href="https://gitee.com/itxinfei/itxinfei-stock/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/star.svg?theme=gvp" alt="star" /></a>
   <a href="https://gitee.com/itxinfei/itxinfei-stock/members"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/fork.svg?theme=gvp" alt="fork" /></a>

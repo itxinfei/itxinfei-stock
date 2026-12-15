@@ -41,6 +41,34 @@ mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境�
 # 起注册中心 / 配置中心 / 网关后，依次启动各业务服务
 ```
 
+## 界面截图
+
+> 以下为仓库自带在线演示站（`docs/demo/`，静态演示数据，不对接真实后端）的真实运行截图，2026-12-15 用 Chrome 实拍，未做修饰。
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-01.png" alt="运营后台 · 交易概览" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 交易概览</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-admin-02.png" alt="运营后台 · 委托与成交" width="100%">
+</div>
+
+<p align="center"><sub>运营后台 · 委托与成交</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-screen-01.png" alt="风控监控 · 风控总览" width="100%">
+</div>
+
+<p align="center"><sub>风控监控 · 风控总览</sub></p>
+
+<div align="center">
+<img src="docs/screenshots/demo-screen-02.png" alt="风控监控 · 风险事件" width="100%">
+</div>
+
+<p align="center"><sub>风控监控 · 风险事件</sub></p>
+
 ## 边界
 
 - 这是金融交易平台的课程学习 / 技术选型讲义工程，未附在线演示站，未做生产级压测与安全审计。

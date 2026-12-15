@@ -3,8 +3,8 @@ package com.itxinfei.stock.admin.user.controller;
 import com.itxinfei.stock.entity.user.AuthorityUserRole;
 import com.itxinfei.stock.common.web.vo.ApiRespResult;
 import com.itxinfei.stock.admin.user.service.IAuthorityLogicService;
-import io.swagger.annotations.ApiOperation;
-import io.swagger.annotations.ApiParam;
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
 import lombok.extern.log4j.Log4j2;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.web.bind.annotation.PostMapping;
@@ -30,9 +30,9 @@ public class AuthorityLogicController extends BaseController {
      * 保存角色权限
      */
     @PostMapping(value = "/savePrivileges")
-    @ApiOperation(value = "保存角色权限")
-    public ApiRespResult savePrivileges(@ApiParam(value = "权限列表",required = true) @RequestParam("roleAuth") String roleAuth,
-                                        @ApiParam(value = "角色ID",required = true) @RequestParam("roleId") String roleId) {
+    @Operation(summary = "保存角色权限")
+    public ApiRespResult savePrivileges(@Parameter(description = "权限列表", required = true) @RequestParam("roleAuth") String roleAuth,
+                                        @Parameter(description = "角色ID", required = true) @RequestParam("roleId") String roleId) {
 
         ApiRespResult  result = null;
         try {
@@ -52,7 +52,7 @@ public class AuthorityLogicController extends BaseController {
      * @return
      */
     @PostMapping(value = "/userAssignRoles")
-    @ApiOperation(value = "用户分配角色操作")
+    @Operation(summary = "用户分配角色操作")
     public ApiRespResult userAssignRoles(AuthorityUserRole authorityUserRole) {
 
         ApiRespResult  result = null;

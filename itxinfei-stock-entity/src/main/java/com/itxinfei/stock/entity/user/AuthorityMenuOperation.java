@@ -1,7 +1,7 @@
 package com.itxinfei.stock.entity.user;
 
 import com.itxinfei.stock.entity.base.BaseEntity;
-import io.swagger.annotations.Api;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.Data;
 
 import jakarta.persistence.Entity;
@@ -12,7 +12,7 @@ import jakarta.persistence.Table;
  * t_authority_menu_operation
  *
  */
-@Api(value = "HATEOAS接口-菜单操作管理(AuthorityMenuOperation)")
+@Tag(name = "HATEOAS接口-菜单操作管理(AuthorityMenuOperation)")
 @Entity
 @Table(name="t_authority_menu_operation")
 @Data

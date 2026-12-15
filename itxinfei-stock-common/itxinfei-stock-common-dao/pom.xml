@@ -12,28 +12,20 @@
     <artifactId>itxinfei-stock-common-dao</artifactId>
 
     <dependencies>
-        <!-- Spring Boot Mybatis依赖 -->
+        <!-- MyBatis-Plus boot4 starter（系列统一基线，替代裸 mybatis starter） -->
         <dependency>
-            <groupId>org.mybatis.spring.boot</groupId>
-            <artifactId>mybatis-spring-boot-starter</artifactId>
-            <version>2.1.0</version>
+            <groupId>com.baomidou</groupId>
+            <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
         </dependency>
         <!-- druid 数据库连接池 -->
         <dependency>
             <groupId>com.alibaba</groupId>
-            <artifactId>druid-spring-boot-starter</artifactId>
-            <version>${druid.version}</version>
+            <artifactId>druid-spring-boot-4-starter</artifactId>
         </dependency>
-        <!-- 解决druid log4j监控组件无法使用问题， 不用再额外增加其他LOG框架 -->
+        <!-- mysql 驱动（坐标交 Boot 4.0.10 BOM 管理） -->
         <dependency>
-            <groupId>org.slf4j</groupId>
-            <artifactId>slf4j-log4j12</artifactId>
-        </dependency>
-        <!-- mysql-connector-java -->
-        <dependency>
-            <groupId>mysql</groupId>
-            <artifactId>mysql-connector-java</artifactId>
-            <version>8.0.14</version>
+            <groupId>com.mysql</groupId>
+            <artifactId>mysql-connector-j</artifactId>
         </dependency>
         <!-- postgesql的客户端连接驱动组件 -->
         <dependency>

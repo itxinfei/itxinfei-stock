@@ -1,6 +1,6 @@
 package com.itxinfei.stock.entity.quote;
 
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 
 import jakarta.persistence.Column;
@@ -25,7 +25,7 @@ public class TradeStockKline implements Serializable {
 
 
     @Id
-    @ApiModelProperty(hidden = true)
+    @Schema(hidden = true)
     private Long id;
 
 

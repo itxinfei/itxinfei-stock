@@ -3,9 +3,9 @@ package com.itxinfei.stock.admin.user.repository;
 import com.itxinfei.stock.entity.user.AuthorityMenu;
 import com.itxinfei.stock.entity.user.QAuthorityMenu;
 import com.querydsl.core.types.dsl.StringExpression;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.querydsl.QuerydslPredicateExecutor;
@@ -42,16 +42,16 @@ public interface AuthorityMenuRepository extends QuerydslPredicateExecutor<Autho
      * @param institutionTypeId
      * @return
      */
-    @ApiOperation(value = "根据机构预置类型获取所有菜单")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "机构预置类型编号", name = "institutionTypeId", dataType = "string", required = true)
+    @Operation(summary = "根据机构预置类型获取所有菜单")
+    @Parameters({
+            @Parameter(description = "机构预置类型编号", name = "institutionTypeId", required = true)
     })
     List<AuthorityMenu> findByInstitutionTypeId(@Param("institutionTypeId") String institutionTypeId);
 
 
-    @ApiOperation(value = "根据角色ID查找对应的菜单信息")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "角色ID", name = "roleId", dataType = "string", required = true)
+    @Operation(summary = "根据角色ID查找对应的菜单信息")
+    @Parameters({
+            @Parameter(description = "角色ID", name = "roleId", required = true)
     })
     @Query("select menu from AuthorityMenu menu, AuthorityRoleMenu roleMenu " +
             " where roleMenu.roleId = ?1 and menu.status = 1 " +

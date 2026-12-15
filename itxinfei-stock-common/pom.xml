@@ -12,6 +12,22 @@
     <artifactId>itxinfei-stock-common</artifactId>
     <packaging>pom</packaging>
 
+    <dependencyManagement>
+        <dependencies>
+            <!-- common 子模块（parent 是 common，DM 不下传）显式钉版 MP/druid -->
+            <dependency>
+                <groupId>com.baomidou</groupId>
+                <artifactId>mybatis-plus-spring-boot4-starter</artifactId>
+                <version>3.5.18.1</version>
+            </dependency>
+            <dependency>
+                <groupId>com.alibaba</groupId>
+                <artifactId>druid-spring-boot-4-starter</artifactId>
+                <version>1.2.28</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+
     <modules>
         <module>itxinfei-stock-common-dao</module>
         <module>itxinfei-stock-common-service</module>

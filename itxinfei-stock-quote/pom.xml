@@ -55,8 +55,8 @@
             <artifactId>spring-boot-starter-data-redis</artifactId>        </dependency>
         <!-- sharding-jdbc 依赖 -->
         <dependency>
-            <groupId>io.shardingsphere</groupId>
-            <artifactId>sharding-jdbc-core</artifactId>
+            <groupId>org.apache.shardingsphere</groupId>
+            <artifactId>shardingsphere-jdbc</artifactId>
             <version>${sharding.jdbc.version}</version>
         </dependency>
         <!-- gRPC 公用数据结构依赖 -->

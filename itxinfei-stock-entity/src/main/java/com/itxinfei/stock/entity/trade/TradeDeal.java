@@ -1,7 +1,7 @@
 package com.itxinfei.stock.entity.trade;
 
 import com.itxinfei.stock.entity.base.BaseEntity;
-import io.swagger.annotations.Api;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.Data;
 
 import jakarta.persistence.Entity;
@@ -15,7 +15,7 @@ import java.util.Date;
  * @version 1.0
  * <p>Copyright:Copyright(c)2020</p>
  */
-@Api(value = "HATEOAS接口-成交记录管理(TradeDeal)")
+@Tag(name = "HATEOAS接口-成交记录管理(TradeDeal)")
 @Entity
 @Table(name="t_trade_deal")
 @Data

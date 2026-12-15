@@ -2,7 +2,7 @@ package com.itxinfei.stock.entity.user;
 
 import com.itxinfei.stock.entity.base.BaseEntity;
 import com.itxinfei.stock.entity.vo.ParentAuthorityMenuVo;
-import io.swagger.annotations.Api;
+import io.swagger.v3.oas.annotations.tags.Tag;
 import lombok.Data;
 import org.hibernate.annotations.NotFound;
 import org.hibernate.annotations.NotFoundAction;
@@ -14,7 +14,7 @@ import jakarta.persistence.*;
  * t_authority_menu
  *
  */
-@Api(value = "HATEOAS接口-菜单管理(AuthorityMenu)")
+@Tag(name = "HATEOAS接口-菜单管理(AuthorityMenu)")
 @Entity
 @Table(name="t_authority_menu")
 @Data

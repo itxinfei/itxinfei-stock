@@ -16,9 +16,9 @@ import com.itxinfei.stock.entity.product.QTradeStock;
 import com.itxinfei.stock.entity.product.TradeStock;
 import com.querydsl.core.types.dsl.StringExpression;
 
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 
 /**
  * <p>Description: </p>
@@ -38,15 +38,15 @@ public interface TradeStockRepository extends QuerydslPredicateExecutor<TradeSto
         bindings.bind(obj.code).first(StringExpression::contains); // 股票代码
     }
 
-    @ApiOperation(value = "根据股票编号获取对象")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "股票编号", name = "code", dataType = "string", required = true)
+    @Operation(summary = "根据股票编号获取对象")
+    @Parameters({
+            @Parameter(description = "股票编号", name = "code", required = true)
     })
     TradeStock findByCode(@Param("code") String code);
 
-    @ApiOperation(value = "根据分类编号获取股票数据")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "分类编号", name = "categoryId", dataType = "string", required = true)
+    @Operation(summary = "根据分类编号获取股票数据")
+    @Parameters({
+            @Parameter(description = "分类编号", name = "categoryId", required = true)
     })
     List<TradeStock> findByCategoryId(@Param("categoryId") Long categoryId);
 }

@@ -15,10 +15,10 @@ import com.itxinfei.stock.entity.user.AuthorityUser;
 import com.itxinfei.stock.common.web.vo.ApiRespResult;
 import com.itxinfei.stock.admin.user.service.IAuthorityUserService;
 
-import io.swagger.annotations.Api;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 import lombok.extern.log4j.Log4j2;
 
 /**
@@ -29,7 +29,7 @@ import lombok.extern.log4j.Log4j2;
  * @name   
  * <p>Copyright:Copyright(c)2020</p>
  */
-@Api(value = "用户管理接口",tags = "用户管理接口")
+@Tag(name = "用户管理接口")
 @RestController
 @RequestMapping("/authorityUser")
 @Log4j2
@@ -43,7 +43,7 @@ public class AuthorityUserController extends BaseController {
     private IAuthorityUserService authorityUserService;
 
     @PostMapping(value = "/addUser")
-    @ApiOperation(value = "新建用户接口")
+    @Operation(summary = "新建用户接口")
     public ApiRespResult addUser(@Valid AuthorityUser user) {
 
         ApiRespResult  result = null;
@@ -65,10 +65,10 @@ public class AuthorityUserController extends BaseController {
 
 
     @PostMapping(value = "/login")
-    @ApiOperation(value = "用户登陆接口")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "用户账号", name = "userAccount", dataType = "string", required = true),
-            @ApiImplicitParam(value = "用户密码", name = "password", dataType = "string", required = true)
+    @Operation(summary = "用户登陆接口")
+    @Parameters({
+            @Parameter(description = "用户账号", name = "userAccount", required = true),
+            @Parameter(description = "用户密码", name = "password", required = true)
     })
     public ApiRespResult login(@Size(min = 1, max = 32,message = "账号长度必须为1到32")
                                @RequestParam("userAccount") String userAccount,
@@ -91,8 +91,8 @@ public class AuthorityUserController extends BaseController {
 
 
     @PostMapping(value="/resetPwd")
-    @ApiOperation(value = "重置密码接口")
-    @ApiImplicitParam(value = "用户账号", name = "account", dataType = "string", required = true)
+    @Operation(summary = "重置密码接口")
+    @Parameter(description = "用户账号", name = "account", required = true)
     public ApiRespResult resetPwd(String account) throws Exception{
 
         ApiRespResult  result = null;

@@ -2,6 +2,12 @@
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>4.0.10</version>
+        <relativePath/>
+    </parent>
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>com.itxinfei.stock</groupId>
@@ -52,13 +58,13 @@
         <maven.compiler.target>25</maven.compiler.target>
         <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>
         <maven-jar-plugin.version>3.1.0</maven-jar-plugin.version>
-        <swagger.version>2.9.2</swagger.version>
-        <postgresql.version>42.2.5</postgresql.version>
-        <grpc.version>2.5.0.RELEASE</grpc.version>
-        <sharding.jdbc.version>3.1.0</sharding.jdbc.version>
         <guava.version>33.7.2-jre</guava.version>
-        <seata.version>0.9.0</seata.version>
-        <xxl.job.version>2.1.0</xxl.job.version>
+        <!-- 以下属性被 5 个活跃模块（deal/finance/task/pending/quote）引用，按部署手册 §2.1 定版恢复 -->
+        <seata.version>2.6.0</seata.version>
+        <xxl.job.version>3.5.0</xxl.job.version>
+        <sharding.jdbc.version>5.5.3</sharding.jdbc.version>
+        <!-- grpc starter：net.devh 3.x 待兼容性验证，本轮先回 2.5.0 保构建，后续单独立项 -->
+        <grpc.version>2.5.0.RELEASE</grpc.version>
     </properties>
 
     <dependencies>
@@ -87,19 +93,17 @@
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
-            <!-- Spring Boot 组件 -->
-            <dependency>
-                <groupId>org.springframework.boot</groupId>
-                <artifactId>spring-boot-dependencies</artifactId>
-                <version>${spring-boot.version}</version>
-                <type>pom</type>
-                <scope>import</scope>
-            </dependency>
             <!-- httpclient 4.x：Boot 4 BOM 不再管理旧坐标，显式钉版 -->
             <dependency>
                 <groupId>org.apache.httpcomponents</groupId>
                 <artifactId>httpclient</artifactId>
                 <version>4.5.14</version>
+            </dependency>
+            <!-- fastjson1 API 兼容包（fastjson2 坐标，包名不变，代码不动） -->
+            <dependency>
+                <groupId>com.alibaba</groupId>
+                <artifactId>fastjson</artifactId>
+                <version>2.0.66</version>
             </dependency>
         </dependencies>
 

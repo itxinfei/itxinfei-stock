@@ -3,9 +3,9 @@ package com.itxinfei.stock.admin.user.repository;
 import com.itxinfei.stock.entity.user.AuthorityRole;
 import com.itxinfei.stock.entity.user.QAuthorityRole;
 import com.querydsl.core.types.dsl.StringExpression;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.querydsl.QuerydslPredicateExecutor;
@@ -37,15 +37,15 @@ public interface AuthorityRoleRepository extends QuerydslPredicateExecutor<Autho
     }
 
 
-    @ApiOperation(value = "根据角色名称获取数据")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "角色名称", name = "roleName", dataType = "string", required = true)
+    @Operation(summary = "根据角色名称获取数据")
+    @Parameters({
+            @Parameter(description = "角色名称", name = "roleName", required = true)
     })
     List<AuthorityRole> findByRoleName(@Param("roleName") String roleName, Pageable pageable);
 
-    @ApiOperation(value = "根据机构ID获取所有角色")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "机构ID", name = "institutionId", dataType = "long", required = true)
+    @Operation(summary = "根据机构ID获取所有角色")
+    @Parameters({
+            @Parameter(description = "机构ID", name = "institutionId", required = true)
     })
     List<AuthorityRole> findByInstitutionId(@Param("institutionId") Long institutionId);
 

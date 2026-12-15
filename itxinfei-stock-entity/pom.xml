@@ -17,11 +17,17 @@
             <groupId>org.springframework.boot</groupId>
             <artifactId>spring-boot-starter-data-jpa</artifactId>
         </dependency>
-        <!-- swagger2 依赖 -->
+        <!-- swagger 注解（@Tag/@Schema，替代 springfox；io.swagger.v3 坐标） -->
         <dependency>
-            <groupId>io.springfox</groupId>
-            <artifactId>springfox-swagger2</artifactId>
-            <version>${swagger.version}</version>
+            <groupId>io.swagger.core.v3</groupId>
+            <artifactId>swagger-annotations-jakarta</artifactId>
+            <version>2.2.44</version>
+        </dependency>
+        <!-- jackson 2 注解（@JsonIgnore，Boot 4 主用 Jackson 3，此桥保留旧注解） -->
+        <dependency>
+            <groupId>com.fasterxml.jackson.core</groupId>
+            <artifactId>jackson-annotations</artifactId>
+            <version>2.21</version>
         </dependency>
         <!-- QueryDSL 插件（jakarta 变体，适配 JPA 3） -->
         <dependency>

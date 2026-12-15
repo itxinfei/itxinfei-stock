@@ -1,9 +1,9 @@
 package com.itxinfei.stock.admin.user.repository;
 
 import com.itxinfei.stock.entity.user.AuthorityMenuOperation;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.jpa.repository.JpaRepository;
@@ -26,9 +26,9 @@ import java.util.List;
 public interface AuthorityMenuOperationRepository extends CrudRepository<AuthorityMenuOperation, Long>, PagingAndSortingRepository<AuthorityMenuOperation, Long>, JpaSpecificationExecutor<AuthorityMenuOperation> {
 
 
-    @ApiOperation(value = "根据角色ID查找对应的菜单操作信息")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "角色ID", name = "roleId", dataType = "string", required = true)
+    @Operation(summary = "根据角色ID查找对应的菜单操作信息")
+    @Parameters({
+            @Parameter(description = "角色ID", name = "roleId", required = true)
     })
     @Query("select menuOpt from AuthorityMenuOperation menuOpt, AuthorityRoleOperation roleOpt " +
             " where roleOpt.roleId= ?1 and menuOpt.status = 1 " +
@@ -37,9 +37,9 @@ public interface AuthorityMenuOperationRepository extends CrudRepository<Authori
 
 
 
-    @ApiOperation(value = "根据机构类型查找对应的菜单操作信息")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "机构类型", name = "institution", dataType = "string", required = true)
+    @Operation(summary = "根据机构类型查找对应的菜单操作信息")
+    @Parameters({
+            @Parameter(description = "机构类型", name = "institution", required = true)
     })
     @Query("select menuOpt from AuthorityMenuOperation menuOpt, AuthorityMenu menu " +
             " where menu.institutionTypeId = ?1 " +
@@ -47,9 +47,9 @@ public interface AuthorityMenuOperationRepository extends CrudRepository<Authori
     public List<AuthorityMenuOperation> findByInstitution(@Param("institution") String institution);
 
 
-    @ApiOperation(value = "根据菜单ID获取所有操作信息")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "菜单ID", name = "menuId", dataType = "string", required = true)
+    @Operation(summary = "根据菜单ID获取所有操作信息")
+    @Parameters({
+            @Parameter(description = "菜单ID", name = "menuId", required = true)
     })
     public List<AuthorityMenuOperation> findByMenuId(@Param("menuId") Long menuId);
 

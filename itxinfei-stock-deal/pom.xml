@@ -68,7 +68,7 @@
         </dependency>
         <!--Seata 分布式事务依赖组件 -->
         <dependency>
-            <groupId>io.seata</groupId>
+            <groupId>org.apache.seata</groupId>
             <artifactId>seata-all</artifactId>
             <version>${seata.version}</version>
         </dependency>

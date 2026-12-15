@@ -14,9 +14,9 @@ import com.itxinfei.stock.entity.product.QTradeStockCategory;
 import com.itxinfei.stock.entity.product.TradeStockCategory;
 import com.querydsl.core.types.dsl.StringExpression;
 
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 
 /**
  * <p>Description: </p>
@@ -37,9 +37,9 @@ public interface TradeStockCategoryRepository extends QuerydslPredicateExecutor<
         bindings.bind(obj.code).first(StringExpression::contains); // 模糊查询, 分类编号
     }
 
-    @ApiOperation(value = "根据分类编号获取对象")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "分类编号", name = "code", dataType = "string", required = true)
+    @Operation(summary = "根据分类编号获取对象")
+    @Parameters({
+            @Parameter(description = "分类编号", name = "code", required = true)
     })
     TradeStockCategory findByCode(@Param("code") String code);
 }

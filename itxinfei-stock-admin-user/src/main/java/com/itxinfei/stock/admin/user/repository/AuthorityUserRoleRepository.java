@@ -1,9 +1,9 @@
 package com.itxinfei.stock.admin.user.repository;
 
 import com.itxinfei.stock.entity.user.AuthorityUserRole;
-import io.swagger.annotations.ApiImplicitParam;
-import io.swagger.annotations.ApiImplicitParams;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.Parameter;
+import io.swagger.v3.oas.annotations.Parameters;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.data.jpa.repository.JpaSpecificationExecutor;
 import org.springframework.data.jpa.repository.Modifying;
 import org.springframework.data.jpa.repository.Query;
@@ -27,16 +27,16 @@ import java.util.List;
 @RepositoryRestResource(path = "/authorityUserRole")
 public interface AuthorityUserRoleRepository extends CrudRepository<AuthorityUserRole, Long>, PagingAndSortingRepository<AuthorityUserRole, Long>, JpaSpecificationExecutor<AuthorityUserRole> {
 
-    @ApiOperation(value = "根据用户ID获取所有已分配的角色")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "用户ID", name = "userId", dataType = "Long", required = true)
+    @Operation(summary = "根据用户ID获取所有已分配的角色")
+    @Parameters({
+            @Parameter(description = "用户ID", name = "userId", required = true)
     })
     List<AuthorityUserRole> findAllByUserId(@Param("userId") Long userId);
 
 
-    @ApiOperation(value = "根据角色ID获取所有用户与角色的关联关系")
-    @ApiImplicitParams({
-            @ApiImplicitParam(value = "角色ID", name = "roleId", dataType = "Long", required = true)
+    @Operation(summary = "根据角色ID获取所有用户与角色的关联关系")
+    @Parameters({
+            @Parameter(description = "角色ID", name = "roleId", required = true)
     })
     List<AuthorityUserRole> findAllByRoleId(@Param("roleId") Long roleId);
 

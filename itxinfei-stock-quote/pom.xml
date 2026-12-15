@@ -59,6 +59,12 @@
             <artifactId>shardingsphere-jdbc</artifactId>
             <version>${sharding.jdbc.version}</version>
         </dependency>
+        <!-- 分片 feature：5.5.x 的 shardingsphere-jdbc 只带 single/sql-federation，分片能力需显式引入 -->
+        <dependency>
+            <groupId>org.apache.shardingsphere</groupId>
+            <artifactId>shardingsphere-sharding-core</artifactId>
+            <version>${sharding.jdbc.version}</version>
+        </dependency>
         <!-- gRPC 公用数据结构依赖 -->
         <dependency>
             <groupId>com.itxinfei.stock</groupId>

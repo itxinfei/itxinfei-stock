@@ -35,7 +35,7 @@ spring:
     type: com.alibaba.druid.pool.DruidDataSource
     driver-class-name: com.mysql.cj.jdbc.Driver
     username: root
-    password: 654321
+    password: ${DB_PASSWORD:}
     url: jdbc:mysql://192.168.19.150:3306/trade_stock?useUnicode=true&characterEncoding=UTF-8&useSSL=false
     druid:
       # 连接池的配置信息
@@ -77,7 +77,7 @@ spring:
         # 登录名
         login-username: admin
         # 登录密码
-        login-password: admin123
+        login-password: ${DRUID_LOGIN_PASSWORD:}
         # 监控后台开关， 开启可通过后台管理查看
         enabled: true
   # Redis 缓存配置
@@ -107,7 +107,7 @@ mybatis:
 # ceph swift 认证信息配置
 ceph:
   username: cephtester:subtester
-  password: 654321
+  password: ${DB_PASSWORD:}
   authUrl: http://10.10.20.11:7480/auth/1.0
   defaultContainerName: user_datainfo
 

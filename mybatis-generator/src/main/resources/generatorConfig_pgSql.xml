@@ -15,7 +15,7 @@
         <jdbcConnection driverClass="org.postgresql.Driver"
                         connectionURL="jdbc:postgresql://192.168.19.150:5432/trade_stock"
                         userId="office"
-                        password="654321">
+                        password="${DB_PASSWORD}">
         </jdbcConnection>
 
         <javaTypeResolver >

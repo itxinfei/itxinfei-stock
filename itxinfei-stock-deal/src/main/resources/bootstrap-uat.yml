@@ -16,7 +16,7 @@ spring:
       type: com.alibaba.druid.pool.DruidDataSource
       driver-class-name: com.mysql.cj.jdbc.Driver
       username: root
-      password: 654321
+      password: ${DB_PASSWORD:}
       url: jdbc:mysql://127.0.0.1:23306/trade_stock?useUnicode=true&characterEncoding=UTF-8&useSSL=false
       druid:
         # 连接池的配置信息
@@ -58,7 +58,7 @@ spring:
           # 登录名
           login-username: admin
           # 登录密码
-          login-password: admin123
+          login-password: ${DRUID_LOGIN_PASSWORD:}
           # 监控后台开关， 开启可通过后台管理查看
           enabled: true
    # Jpa功能配置
@@ -106,7 +106,7 @@ swagger:
   termsOfServiceUrl: http://trade-stock
   contact:
     name: mirson
-    email: mirson.ho@163.com
+    email: itxinfei@gmail.com
     url: http://trade-stock
 
 #mybatis 配置

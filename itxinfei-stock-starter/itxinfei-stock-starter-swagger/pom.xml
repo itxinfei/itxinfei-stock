@@ -11,38 +11,17 @@
 
     <artifactId>itxinfei-stock-starter-swagger</artifactId>
 
+    <properties>
+        <!-- 与 logistics 等工作区口径一致；springdoc 不在 spring-boot-dependencies BOM 管理范围 -->
+        <springdoc.version>3.2.1</springdoc.version>
+    </properties>
+
     <dependencies>
-        <!-- Swagger API文档 -->
+        <!-- springdoc OpenAPI（Boot 4 适配，替代已停维护的 springfox） -->
         <dependency>
-            <groupId>io.springfox</groupId>
-            <artifactId>springfox-swagger-ui</artifactId>
-            <version>${swagger.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>com.google.guava</groupId>
-            <artifactId>guava</artifactId>
-            <version>20.0</version>
-        </dependency>
-        <dependency>
-            <groupId>io.springfox</groupId>
-            <artifactId>springfox-swagger2</artifactId>
-            <version>${swagger.version}</version>
-        </dependency>
-        <dependency>
-            <groupId>org.springframework.boot</groupId>
-            <artifactId>spring-boot-starter-data-rest</artifactId>
-        </dependency>
-        <!-- Swagger ui 风格 组件-->
-        <dependency>
-            <groupId>com.github.xiaoymin</groupId>
-            <artifactId>swagger-bootstrap-ui</artifactId>
-            <version>1.9.3</version>
-        </dependency>
-        <!-- swagger 支持 data rest 接口的依赖 -->
-        <dependency>
-            <groupId>io.springfox</groupId>
-            <artifactId>springfox-data-rest</artifactId>
-            <version>${swagger.version}</version>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>${springdoc.version}</version>
         </dependency>
     </dependencies>
 </project>

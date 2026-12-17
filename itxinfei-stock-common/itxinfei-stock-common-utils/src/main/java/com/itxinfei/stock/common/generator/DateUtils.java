@@ -20,6 +20,7 @@ import java.util.Date;
  * <p>Copyright:Copyright(c)2019</p>
  */
 public class DateUtils {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(DateUtils.class);
 
     /**
      * 格式化日期， 标准格式
@@ -232,13 +233,13 @@ public class DateUtils {
 //        System.out.println(getFmtDateByTime(parse2TimeMillis("2019-08-28 00:27:16")));
 
         Long timemills = 1566923236L;
-        System.out.println(parse2Timestamp(timemills));
+        log.info("{}", parse2Timestamp(timemills));
         // 1566403200
         // 1566489599
 
-        System.out.println(parse2TimeSeconds("2019-12-13 17:23:12"));
+        log.info("{}", parse2TimeSeconds("2019-12-13 17:23:12"));
 
-        System.out.println(parse2TimeSeconds("2020-01-06 17:23:12"));
+        log.info("{}", parse2TimeSeconds("2020-01-06 17:23:12"));
 
     }
 

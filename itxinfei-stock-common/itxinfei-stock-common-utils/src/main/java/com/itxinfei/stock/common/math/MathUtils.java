@@ -12,6 +12,7 @@ import java.text.NumberFormat;
  * <p>Copyright:Copyright(c)2019</p>
  */
 public class MathUtils {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(MathUtils.class);
 
     //默认除法运算精度
     private static final int DEF_DIV_SCALE = 4;
@@ -317,18 +318,18 @@ public class MathUtils {
 //
 //        System.out.println(div2Long(81265, 200000, 4));
 
-        System.out.println(div2Double(5356.89, 236.78));
+        log.info("{}", div2Double(5356.89, 236.78));
         // 12684044142
-        System.out.println(div2Long(535689, 23678));
-        System.out.println(mul2Long(535689, 23678));
+        log.info("{}", div2Long(535689, 23678));
+        log.info("{}", mul2Long(535689, 23678));
 
-        System.out.println(calcCommission(218698, 22.27));
+        log.info("{}", calcCommission(218698, 22.27));
 
-        System.out.println(divLong(10000, 3));
+        log.info("{}", divLong(10000, 3));
 
-        System.out.println(round2Double(1234l, 2));
+        log.info("{}", round2Double(1234l, 2));
 
-        System.out.println(div2Double(10, 552) * 100 );
+        log.info("{}", div2Double(10, 552) * 100 );
     }
 
 }

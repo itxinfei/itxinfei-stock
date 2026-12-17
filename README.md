@@ -112,7 +112,6 @@ mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境�
 股票是一种由股份制有限公司签发的用以证明股东所持股份的凭证，它表明股票的持有者对股份公司的部分资本拥有所有权。由于股票包含有经济利益，且可以上市流通转让，股票也是一种有价证券。我国上市公司的股票是在上海证券交易所和深圳证券交易所发行，投资者一般在证券经纪公司开户交易。
 + 什么是K线
 股市及期货市场中的K线图的画法包含四个数据，即开盘价、最高价、最低价、收盘价，所有的k线都是围绕这四个数据展开，反映大势的状况和价格信息。如果把每日的K线图放在一张纸上，就能得到日K线图，同样也可画出周K线图、月K线图。
-![kline](docs/images/kline.png)
 + 基本规则
    + 交易时间
    上午9：30 --11：30 
@@ -159,27 +158,22 @@ mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境�
 
 整个平台支持三个层级运作， 包含 B 端交易商、 营运中心与顶层集团。
 本项目侧重 B2C 的业务， 可以忽略营 运中心层级， 重点关注 B 端交易商与C 端用户的功能实现。
-![bussiness](docs/images/bussiness.png)
 
 核心功能包含行情订阅、K线呈现、撮合交易、深度成交、市价成交、限价委托、手动撤单、仓位总览、资金总览等等。实现整个完整服务流程。
 
-![business_mind](docs/images/business_mind.png)
 
 #### 3.4 架构设计介绍
 
 + 服务架构设计
-![image-20191211160023857](docs/images/image-20191211160023857.png)
 
 + 功能架构设计
 
-![gongneng](docs/images/gongneng.png)
 
 
 
 
 + 技术架构设计：
   
-   ![image-20191211151811125](docs/images/image-20191211151811125.png)
 
 
 
@@ -325,7 +319,6 @@ ZeroMQ有较好的吞吐性能， 但是其成熟度不高， 事务、集群与
 
 那么剩下RocketMQ和Kafka， 这两种队列都是针对大数据设计， 高吞吐性能，特征都比较相似；但是Kafka吞吐性能单机可以达到百万级， 而RocketMQ在十万级 ， 是不是就可以采用Kafka？ 性能问题解决了， 但是数据的一致性呢？ Kafka正因为其高性能，每个Partition一个物理文件， 带来的弊端是不能严格保证顺序， 这样就会导致数据出现错乱， 而金融场景对这点是非常严格苛刻， RocketMQ正是借鉴Kafka架构重新设计， 可以支持上千个Topic而不衰减。
 
-![rocketmq_performance](docs\images\rocketmq_performance.png)
 
 RocketMQ消息投递保证了严苛的顺序， 虽然单机吞吐量不及Kafka， 但是可以通过集群方式弥补， 没有完美的技术， 基于这些特征， RocketMQ更适合金融场景的运用， 也是经过阿里支付场景海量数据的验证。
 
@@ -459,7 +452,6 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
     nacos.security.ignore.urls=/**
     ```
     执行bin目录下的startup.cmd启动， 访问http://127.0.0.1:8848/nacos 正常开到管理后台界面。
-    ![nacos](images\nacos.png)
 
 3. 工程搭建
    引入目前最新版本的[Spring Cloud Alibaba](https://github.com/alibaba/spring-cloud-alibaba)， 基于Spring Cloud Finchley版本封装。
@@ -587,7 +579,6 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
 
 
 + 创建网关工程
-  ![stock-gateway](docs\images\stock-gateway.png)
   StockGatewayApplication运行主类代码：
 
   ```java
@@ -643,7 +634,6 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
 
 
 + **创建用户服务工程**
-![stock-user](docs\images\stock-user.png)
 
     POM依赖：
   
@@ -704,7 +694,6 @@ Version 版本号： 主版本号代表产品方向改变，新功能， 新需�
 
 4. 启动工程并检查
     分别启动stock-gateway和stock-user两个工程， 启动正常可以在Nacos控制台看到两个服务：
-    ![nacos_register](docs\images\nacos_register.png)
 
     可以看到， 两个服务成功注册。 
 

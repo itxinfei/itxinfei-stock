@@ -19,6 +19,7 @@ import lombok.extern.log4j.Log4j2;
  */
 @Log4j2
 public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(ClientBoundHandler.class);
     /**
      * 定义请求类型， 用来记录需要发送的预置消息（连接建立后即发送）
      */
@@ -53,7 +54,7 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
 
     @Override
     public void channelActive(ChannelHandlerContext ctx) throws Exception {
-        System.out.println("********** Server Connected **********");
+        log.info());
         // 创建业务处理器
         businessHandler = new BusinessHandler(ctx.channel());
         // 调用预置方法
@@ -81,12 +82,12 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
                             businessHandler.getKline();
                         }else if("4".equals(command)) {
                             // 用户撤单接口
-                            System.out.println("Enter OrderId: ");
+                            log.info());
                             String order = readInput(recv);
                             businessHandler.recallOrder(order);
                         }else if("5".equals(command)) {
                             // 查询订单详情
-                            System.out.println("Enter OrderId: ");
+                            log.info());
                             String order = readInput(recv);
                             businessHandler.getOrder(order);
                         }else if("6".equals(command)) {
@@ -101,11 +102,11 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
                         }else if("m".equalsIgnoreCase(command)) {
                             showMenu();
                         }else {
-                            System.out.println("Unrecognized Command!");
+                            log.info());
                         }
                     }
                 } catch (Exception e) {
-                    e.printStackTrace();
+                    log.error("if", e);
                 }
             }
         }).start();
@@ -127,7 +128,7 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
             }
             return recv.toString();
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("while", e);
         }
         return null;
     }
@@ -141,7 +142,7 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
                 // TODO 预置方法的调用处理
 //                businessHandler.placeOrder();
             }catch (Exception e) {
-                e.printStackTrace();
+                log.error("if", e);
             }
         }
 
@@ -151,17 +152,17 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
      * 显示主菜单(列出所有的交互指令)
      */
     private void showMenu() {
-        System.out.println("Please Enter Command: ");
-        System.out.println("1: User Login 【用户登录】");
-        System.out.println("2: Place Order 【用户下单】");
-        System.out.println("3: Get Kline Data【获取K线数据】");
-        System.out.println("4: Recall Order【用户撤单】");
-        System.out.println("5: Get Order【查询订单详情】");
-        System.out.println("6: Get Positions【查询用户持仓数据】");
-        System.out.println("7: Get Finance Summary【获取账户资金总览信息】");
-        System.out.println("8: Get Account Settlements【获取账户交割单数据】");
-        System.out.println("M: 返回主界面【退出】");
-        System.out.println("0: Exit 【退出客户端】");
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
+        log.info());
     }
 
     /**
@@ -194,17 +195,17 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
             WebSocketFrame frame = (WebSocketFrame)msg;
             if(frame instanceof TextWebSocketFrame) {
                 TextWebSocketFrame textFrame = (TextWebSocketFrame)frame;
-                System.out.println("receive TextWebSocketFrame");
+                log.info());
             }else if(frame instanceof BinaryWebSocketFrame) {
                 BinaryWebSocketFrame binaryWebSocketFrame = (BinaryWebSocketFrame)frame;
                 ByteBuf byteBuf = frame.content();
                 byte[] array = ByteBufUtil.getBytes(byteBuf, byteBuf.readerIndex(), byteBuf.readableBytes(), false);
                 recvProtoMsg(ResponseMessage.parseFrom(array));
-                System.out.println("receive BinaryWebSocketFrame");
+                log.info());
             }else if(frame instanceof PongWebSocketFrame) {
-                System.out.println("receive PongWebSocketFrame");
+                log.info());
             }else if(frame instanceof CloseWebSocketFrame) {
-                System.out.println("receive CloseWebSocketFrame");
+                log.info());
                 ch.close();
             }
         }
@@ -216,33 +217,33 @@ public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {
      */
     private void recvProtoMsg(ResponseMessage msg) {
         StockHeadProto.StockHead stockHead = msg.getStockHead();
-        System.out.println("******** Receive Server Message ********");
-        System.out.println("== seqId: " + stockHead.getSeqId());
-        System.out.println("== requestType: " + stockHead.getRequestType());
-        System.out.println("== status: " + stockHead.getStatus());
-        System.out.println("== message: " + msg.getMessage());
+        log.info());
+        log.info("== seqId: {}", stockHead.getSeqId());
+        log.info("== requestType: {}", stockHead.getRequestType());
+        log.info("== status: {}", stockHead.getStatus());
+        log.info("== message: {}", msg.getMessage());
         if(stockHead.getRequestType() == StockHeadProto.RequestType.PLACE_ORDER) {
-            System.out.println(" == order id: " + msg.getPlaceOrderResp().getDealId());
+            log.info(" == order id: {}", msg.getPlaceOrderResp().getDealId());
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.QUOTE_REALTIME) {
-            System.out.println(" == 实时行情 【" + msg.getQuoteRealtimeResp().getStockName() + "】");
-            System.out.println(msg.getQuoteRealtimeResp().toString());
+            log.info(" == 实时行情 【{}", msg.getQuoteRealtimeResp().getStockName() + "】");
+            log.info("{}", msg.getQuoteRealtimeResp().toString());
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.QUOTE_KLINE) {
-            System.out.println(" == 获取K线数据");
-            System.out.println(" == data size: " + msg.getKlineDataRespLists().getKlineDataRespCount());
-            System.out.println(" == data List: " + msg.getKlineDataRespLists());
+            log.info());
+            log.info(" == data size: {}", msg.getKlineDataRespLists().getKlineDataRespCount());
+            log.info(" == data List: {}", msg.getKlineDataRespLists());
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.GET_ORDER) {
             if(null != msg.getGetOrderResp() && msg.getGetOrderResp().getId() > 0) {
-                System.out.println("== order detail data: ");
-                System.out.println(msg.getGetOrderResp());
+                log.info());
+                log.info("{}", msg.getGetOrderResp());
             }
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.GET_ALL_POSITIONS) {
-            System.out.println("== data size : " + msg.getGetAllPositionList().getGetAllPositionDataCount());
-            System.out.println("== data list: " + msg.getGetAllPositionList());
+            log.info("== data size : {}", msg.getGetAllPositionList().getGetAllPositionDataCount());
+            log.info("== data list: {}", msg.getGetAllPositionList());
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.GET_FINANCE_OVERVIEW) {
-            System.out.println("== data : " + msg.getGetFinanceOverviewResp());
+            log.info("== data : {}", msg.getGetFinanceOverviewResp());
         }else if(stockHead.getRequestType() == StockHeadProto.RequestType.GET_ACCOUNT_SETTLEMENTS) {
-            System.out.println("== data size: " + msg.getGetAccountSettlementRespDataList().getGetAccountSettlementRespDataCount());
-            System.out.println("== data list: " + msg.getGetAccountSettlementRespDataList());
+            log.info("== data size: {}", msg.getGetAccountSettlementRespDataList().getGetAccountSettlementRespDataCount());
+            log.info("== data list: {}", msg.getGetAccountSettlementRespDataList());
         }
     }
 

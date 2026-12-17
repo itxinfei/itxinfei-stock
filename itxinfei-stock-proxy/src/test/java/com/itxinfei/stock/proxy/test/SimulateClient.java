@@ -38,6 +38,7 @@ import static io.netty.buffer.Unpooled.wrappedBuffer;
  */
 @Log4j2
 public class SimulateClient {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(SimulateClient.class);
 
     /**
      * 服务端的IP
@@ -88,19 +89,19 @@ public class SimulateClient {
                         pipeline.addLast(new MessageToMessageDecoder<WebSocketFrame>() {
                             @Override
                             protected void decode(ChannelHandlerContext ctx, WebSocketFrame frame, List<Object> objs) throws Exception {
-                                System.out.println("MessageToMessageDecoder msg ------------------------");
+                                log.info());
                                 if (frame instanceof TextWebSocketFrame) {
                                     TextWebSocketFrame textFrame = (TextWebSocketFrame)frame;
-                                    System.out.println("TextWebSocketFrame");
+                                    log.info());
                                 } else if (frame instanceof BinaryWebSocketFrame) {
                                     ByteBuf buf = ((BinaryWebSocketFrame) frame).content();
                                     objs.add(buf);
                                     buf.retain();
-                                    System.out.println("BinaryWebSocketFrame received------------------------");
+                                    log.info());
                                 } else if (frame instanceof PongWebSocketFrame) {
-                                    System.out.println("WebSocket Client received pong");
+                                    log.info());
                                 } else if (frame instanceof CloseWebSocketFrame) {
-                                    System.out.println("receive close frame");
+                                    log.info());
                                 }
 
                             }
@@ -145,10 +146,10 @@ public class SimulateClient {
             handshaker.handshake(channel);
             handler.setHandshaker(handshaker);
             future = handler.handshakeFuture().sync();
-            System.out.println("handshake complete.");
+            log.info());
 
         } catch (Exception e) {
-            e.printStackTrace();
+            log.error("if", e);
             log.error(e.getMessage(), e);
         }
     }

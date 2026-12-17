@@ -15,6 +15,7 @@ import lombok.extern.log4j.Log4j2;
  */
 @Log4j2
 public class BusinessHandler {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(BusinessHandler.class);
 
     private Channel ctx;
 
@@ -53,12 +54,12 @@ public class BusinessHandler {
         // 委托类型(0:市价单, 1: 限价单)
         int type = 1;
 
-        System.out.println("****** Send Place Order , Params ******");
-        System.out.println("== direct:" + direct);
-        System.out.println("== execPrice:" + execPrice);
-        System.out.println("== volume:" + volume);
-        System.out.println("== stockId:" + stockId);
-        System.out.println("== type:" + type);
+        log.info());
+        log.info("== direct:{}", direct);
+        log.info("== execPrice:{}", execPrice);
+        log.info("== volume:{}", volume);
+        log.info("== stockId:{}", stockId);
+        log.info("== type:{}", type);
 
         // 构造头部消息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder()
@@ -82,9 +83,9 @@ public class BusinessHandler {
     public void userLogin() {
         String userNo = "admin";
         String userPwd = "admin";
-        System.out.println("******* Send User Login, Parameters *******");
-        System.out.println("== useNo : " + userNo );
-        System.out.println("== userPwd: " + userPwd);
+        log.info());
+        log.info("== useNo : {}", userNo );
+        log.info("== userPwd: {}", userPwd);
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder().setSeqId(seqId ++ ).setRequestType(StockHeadProto.RequestType.USER_LOGIN).build();
@@ -105,10 +106,10 @@ public class BusinessHandler {
         String stockCode = "601398";
         long timeStart = 1l;
         long timeEnd = System.currentTimeMillis();
-        System.out.println("******* Send getKline, Parameters *******");
-        System.out.println("== stockCode : " + stockCode );
-        System.out.println("== timeStart: " + timeStart);
-        System.out.println("== timeEnd: " + timeEnd);
+        log.info());
+        log.info("== stockCode : {}", stockCode );
+        log.info("== timeStart: {}", timeStart);
+        log.info("== timeEnd: {}", timeEnd);
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder().setSeqId(seqId ++ ).setRequestType(StockHeadProto.RequestType.QUOTE_KLINE).build();
@@ -127,8 +128,8 @@ public class BusinessHandler {
     public void recallOrder(String orderIdStr) {
 
         Long orderId = Long.valueOf(orderIdStr);
-        System.out.println("****** Send Recall Order, Parameters ****** ");
-        System.out.println("== orderId: " + orderId);
+        log.info());
+        log.info("== orderId: {}", orderId);
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder()
@@ -151,8 +152,8 @@ public class BusinessHandler {
 
         long orderId = Long.valueOf(order);
 
-        System.out.println("****** Send Get Order, Parameters ****** ");
-        System.out.println("== orderId: " + orderId);
+        log.info());
+        log.info("== orderId: {}", orderId);
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder().setSeqId(seqId ++).setRequestType(StockHeadProto.RequestType.GET_ORDER).build();
@@ -173,7 +174,7 @@ public class BusinessHandler {
      */
     public void getAllPositions() {
 
-        System.out.println("****** Send Get Positions ****** ");
+        log.info());
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder().setSeqId(seqId ++).setRequestType(StockHeadProto.RequestType.GET_ALL_POSITIONS).build();
@@ -192,7 +193,7 @@ public class BusinessHandler {
      */
     public void getAccountFinanceSummary() {
 
-        System.out.println("****** Send Get Account Finance Summary ****** ");
+        log.info());
 
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder().setSeqId(seqId ++).setRequestType(StockHeadProto.RequestType.GET_FINANCE_OVERVIEW).build();
@@ -213,9 +214,9 @@ public class BusinessHandler {
 
         String timeStart = "2020-05-28 00:00:00";
         String timeEnd = "2020-05-28 23:59:59";
-        System.out.println("****** Send Get Account Settlements, Parameters ****** ");
-        System.out.println("== timeStart: " + timeStart + ", " + DateUtils.parse2TimeSeconds(timeStart));
-        System.out.println("== timeEnd: " + timeEnd + ", " + DateUtils.parse2TimeSeconds(timeEnd));
+        log.info());
+        log.info("== timeStart: {}", timeStart + ", " + DateUtils.parse2TimeSeconds(timeStart));
+        log.info("== timeEnd: {}", timeEnd + ", " + DateUtils.parse2TimeSeconds(timeEnd));
         // 构造头部信息
         StockHeadProto.StockHead stockHead = StockHeadProto.StockHead.newBuilder()
                 .setSeqId(seqId ++).setRequestType(StockHeadProto.RequestType.GET_ACCOUNT_SETTLEMENTS).build();

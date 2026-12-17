@@ -256,7 +256,7 @@ public class EncryptUtil {
     }
 
     public static void main(String[] args) throws Exception {
-        System.out.println(encryptSigned("app"));
-        System.out.println(encryptSigned("123"));
+        logger.info("{}", encryptSigned("app"));
+        logger.info("{}", encryptSigned("123"));
     }
 }

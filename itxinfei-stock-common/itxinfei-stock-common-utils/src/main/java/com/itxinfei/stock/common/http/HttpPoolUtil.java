@@ -266,7 +266,7 @@ public class HttpPoolUtil {
                 try {
                     is.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -274,7 +274,7 @@ public class HttpPoolUtil {
                 try {
                     httpResponse.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -347,7 +347,7 @@ public class HttpPoolUtil {
                 try {
                     is.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -355,7 +355,7 @@ public class HttpPoolUtil {
                 try {
                     httpResponse.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -449,7 +449,7 @@ public class HttpPoolUtil {
                 try {
                     is.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -457,7 +457,7 @@ public class HttpPoolUtil {
                 try {
                     httpResponse.close();
                 } catch (IOException e) {
-                    e.printStackTrace();
+                    logger.error("IO 流关闭失败", e);
                 }
             }
 
@@ -509,6 +509,6 @@ public class HttpPoolUtil {
     public static void main(String[] args) throws Exception{
         Long start = System.currentTimeMillis();
         Thread.sleep(3000L);
-        System.out.println(System.currentTimeMillis() - start);
+        logger.info("{}", System.currentTimeMillis() - start);
     }
 }

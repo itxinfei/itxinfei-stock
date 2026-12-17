@@ -12,6 +12,7 @@ import java.util.Map;
  *  Gson封装工具
  */
 public class GsonConvertUtil {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(GsonConvertUtil.class);
 
     /**
      * 采用单例模式, 需要保证线程安全性
@@ -177,7 +178,7 @@ public class GsonConvertUtil {
 
     public static void main(String[] args) {
 
-        System.out.println(GsonConvertUtil.getSingleton().cvtJson2Map("{'a':1, 'b':2}"));
+        log.info("{}", GsonConvertUtil.getSingleton().cvtJson2Map("{'a':1, 'b':2}"));
 
     }
 

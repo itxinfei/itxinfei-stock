@@ -16,6 +16,7 @@ import java.util.List;
  * <p>Copyright:Copyright(c)2019</p>
  */
 public class GeneratorApplication {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(GeneratorApplication.class);
 
 
     public static void main(String[] args) {
@@ -38,15 +39,15 @@ public class GeneratorApplication {
             myBatisGenerator.generate(null);
             // 打印输出的警告信息
             if(warnings.size() >0 ) {
-                System.out.println("Warnning Msg :");
+                log.info());
                 for(String warn : warnings) {
-                    System.out.println(warn);
+                    log.info("{}", warn);
                 }
             }
 
         } catch (Exception e) {
             // 捕获异常
-            e.printStackTrace();
+            log.error("for", e);
         }
 
     }

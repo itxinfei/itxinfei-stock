@@ -29,6 +29,7 @@ import java.util.concurrent.ConcurrentHashMap;
 @Service
 @Log4j2
 public class PendingQuoteConsumer {
+private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(PendingQuoteConsumer.class);
 
     /**
      * 缓存管理器
@@ -165,7 +166,7 @@ public class PendingQuoteConsumer {
 
         // 检查两个数量是否一致
         quoteLastList.forEach(p ->{
-            System.out.println(p.getStockId() + ", total :" + p.getCount() + ", actual :" + p.getVolume());
+            log.info("{}", p.getStockId() + ", total :" + p.getCount() + ", actual :" + p.getVolume());
 
         });
     }

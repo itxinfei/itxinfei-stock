@@ -66,3 +66,5 @@ $RECYCLE.BIN/
 !/docs/.nojekyll
 !/docs/demo/
 !/docs/demo/**
+!/docs/brand/
+!/docs/brand/**

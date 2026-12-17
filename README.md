@@ -1,13 +1,52 @@
-# 心飞智投（itxinfei-stock）
+<p align="center"><img src="docs/brand/banner.png" alt="心飞智投 · ITXINFEI STOCK" width="100%"/></p>
 
-> 官网：<https://itxinfei-stock.pages.dev/> ｜ 演示：<https://itxinfei-stock.pages.dev/demo/>（访问码 itxinfei） ｜ 仓库：<https://gitee.com/itxinfei/itxinfei-stock> · <https://github.com/itxinfei/itxinfei-stock>
+<h1 align="center">心飞智投</h1>
 
-<p>
-  <a href="https://gitee.com/itxinfei/itxinfei-stock/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/star.svg?theme=gvp" alt="star" /></a>
-  <a href="https://gitee.com/itxinfei/itxinfei-stock/members"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/fork.svg?theme=gvp" alt="fork" /></a>
+<p align="center">
+  <b>对标 MT4/MT5 的金融交易平台教学工程：运营后台 / 风控大屏 / 交易端三端，覆盖行情订阅、市价与委托下单、撤单撮合、仓位资金</b><br/>
+  23 个 Maven 模块、11 个启动服务，Spring Boot 4.0.10 + Spring Cloud 2025.1.5 + Spring Cloud Alibaba 2025.1.0.0，Nacos / Gateway / Sentinel / Seata / RocketMQ / gRPC
 </p>
 
-定位：一套对标 MT4/MT5 的金融交易平台工程，覆盖外汇、贵金属、期货、股票的注册开户、行情订阅、市价 / 委托下单、撤单与撮合交易核心链路，遵循 FIX 协议，采用 Spring Cloud 微服务架构。
+<p align="center">
+  <b>GitHub Pages</b>　
+  <a href="https://itxinfei.github.io/itxinfei-stock/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-stock/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-stock/demo/screen/"><b>📊 风控大屏演示</b></a> ·
+  <a href="https://itxinfei.github.io/itxinfei-stock/demo/trade/"><b>📈 交易端演示</b></a>
+</p>
+
+<p align="center">
+  <b>Cloudflare</b>　
+  <a href="https://itxinfei-stock.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/admin/"><b>🖥 运营后台演示</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/screen/"><b>📊 风控大屏演示</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/trade/"><b>📈 交易端演示</b></a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-stock" target="_blank">Gitee</a> ·
+  <a href="https://github.com/itxinfei/itxinfei-stock" target="_blank">GitHub</a> ·
+  <a href="https://gitee.com/itxinfei/itxinfei-stock/releases">版本发布</a>
+</p>
+
+<p align="center">
+  <a href="https://gitee.com/itxinfei/itxinfei-stock/stargazers"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/star.svg?theme=gvp" alt="star"></a>
+  <a href="https://gitee.com/itxinfei/itxinfei-stock/members"><img src="https://gitee.com/itxinfei/itxinfei-stock/badge/fork.svg?theme=gvp" alt="fork"></a>
+</p>
+
+<p align="center">
+  <img src="docs/badges/jdk.svg" alt="Java 25"/>
+  <img src="docs/badges/spring-boot.svg" alt="Spring Boot 4.0.10"/>
+  <img src="docs/badges/spring-cloud.svg" alt="Spring Cloud 2025.1.5"/>
+  <img src="docs/badges/spring-cloud-alibaba.svg" alt="Spring Cloud Alibaba 2025.1.0.0"/>
+  <img src="docs/badges/license.svg" alt="License Apache-2.0"/>
+</p>
+
+<p align="center"><b>简体中文</b> · <a href="README.en.md">English</a></p>
+
+<p align="center"><sub>演示站为静态 mock 数据，不对接真实后端；入口访问码 <code>itxinfei</code>（Cloudflare 与 GitHub Pages 一致），演示账号 <code>admin / demo123456</code> 已预填，各端登录页直接点「登录」即可。完整后端需按「启动命令」与第 2 章环境搭建本地部署。GitHub Pages 为备用镜像。</sub></p>
+
+---
 
 > 下方是项目完整技术讲义（第 1 章项目介绍、第 2 章工程规范与环境搭建），技术选型、架构设计、金融背景均在其中。
 
@@ -30,7 +69,25 @@
 
 ## 技术栈
 
-Spring Boot + Spring Cloud Alibaba + MyBatis，Spring Security OAuth2 统一鉴权，Sentinel 熔断限流，Seata 分布式事务，RocketMQ 消息分发，CAT 全链路监控，Ceph 分布式存储，XXL-JOB 调度，Netty + Protobuf + gRPC 高效通讯，Jenkins + Git + Maven + Docker 持续集成。
+根 POM 统一基线：**Spring Boot 4.0.10 / JDK 25 / Spring Cloud 2025.1.5 / Spring Cloud Alibaba 2025.1.0.0 / Seata 2.6.0**，23 个 Maven 模块（含 7 个技术 demo 与代码生成器）。
+
+| 层 | 选型（按各模块 pom 实测） |
+| --- | --- |
+| 注册 / 配置中心 | Nacos Discovery + Nacos Config |
+| 网关 | Spring Cloud Gateway（WebFlux，`itxinfei-stock-gateway`） |
+| 熔断限流 | Sentinel（`spring-cloud-starter-alibaba-sentinel` + Nacos 数据源） |
+| 分布式事务 | Seata（`seata-all`，含 `seata-demo`） |
+| 消息 | RocketMQ + Spring Cloud Stream（`spring-cloud-starter-stream-rocketmq`） |
+| 安全认证 | Spring Security OAuth2（资源服务器 + `itxinfei-stock-oauth`） |
+| 持久层 | MyBatis-Plus + MyBatis + MySQL + Druid |
+| 缓存 / 会话 | Redis（spring-boot-starter-data-redis）+ Spring Session + Spring Integration Redis |
+| 高效通讯 | gRPC + Protobuf（`itxinfei-stock-struct-proto` / `starter-grpc`）、Netty（`netty-demo`） |
+| 分布式存储 | Ceph（`starter-ceph` / `ceph-demo`） |
+| 任务调度 | XXL-Job（`itxinfei-stock-task`） |
+| 接口文档 | springdoc-openapi（WebMVC / WebFlux UI，近期由 springfox 迁移） |
+| 监控 | Spring Boot Actuator；CAT 为课程设计中的全链路监控方案（pom 未直接引入） |
+
+> 第 2 章「环境搭建」保留课程原始讲义，其中 Spring Boot 2.1.6 / JDK 8 / Nacos 1.0.1 / SCA 2.1.1 等为教学当时版本；**实际构建以根 `pom.xml` 的 4.0.10 / JDK 25 / Cloud 2025.1.5 / SCA 2025.1.0.0 为准**。
 
 ## 启动命令
 
@@ -71,8 +128,12 @@ mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境�
 
 ## 边界
 
-- 这是金融交易平台的课程学习 / 技术选型讲义工程，未附在线演示站，未做生产级压测与安全审计。
+- 这是金融交易平台的课程学习 / 技术选型讲义工程，`docs/demo/` 提供 admin / screen / trade 三端静态 mock 演示（访问码 `itxinfei`），未做生产级压测与安全审计。
 - 文中技术对比与选型案例用于教学，接真实交易前请自行补齐合规、风控与资金安全验证。
+
+## 开源协议
+
+本项目基于 [Apache License 2.0](LICENSE) 开源，详见 [LICENSE](LICENSE)。
 
 ### 第1章 项目介绍 
 

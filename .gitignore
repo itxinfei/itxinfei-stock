@@ -68,3 +68,7 @@ $RECYCLE.BIN/
 !/docs/demo/**
 !/docs/brand/
 !/docs/brand/**
+
+# 商业交付文档需入库（2026-12-18）
+!/docs/paid/
+!/docs/paid/**

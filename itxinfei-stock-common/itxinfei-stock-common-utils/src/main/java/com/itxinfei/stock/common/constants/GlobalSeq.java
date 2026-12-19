@@ -2,7 +2,7 @@ package com.itxinfei.stock.common.constants;
 /**
  * <p>Description: 全局序列表</p>
  * @date 2019/7/24
- * @author 贺锟 
+ * @author itxinfei
  * @version 1.0
  * @name  Mirson
  * <p>Copyright:Copyright(c)2019</p>

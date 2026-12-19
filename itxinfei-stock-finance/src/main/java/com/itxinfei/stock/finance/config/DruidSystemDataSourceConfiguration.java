@@ -14,7 +14,7 @@ import com.alibaba.druid.pool.DruidDataSource;
 /**
  * <p>Description: 多数据源配置 </p>
  * @date 2019/8/6
- * @author 贺锟 
+ * @author itxinfei
  * @version 1.0
  * @name mirson
  * <p>Copyright:Copyright(c)2019</p>

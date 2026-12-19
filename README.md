@@ -85,9 +85,9 @@
 | 分布式存储 | Ceph（`starter-ceph` / `ceph-demo`） |
 | 任务调度 | XXL-Job（`itxinfei-stock-task`） |
 | 接口文档 | springdoc-openapi（WebMVC / WebFlux UI，近期由 springfox 迁移） |
-| 监控 | Spring Boot Actuator；CAT 为课程设计中的全链路监控方案（pom 未直接引入） |
+| 监控 | Spring Boot Actuator；CAT 是全链路监控方案（pom 未直接引入） |
 
-> 第 2 章「环境搭建」保留课程原始讲义，其中 Spring Boot 2.1.6 / JDK 8 / Nacos 1.0.1 / SCA 2.1.1 等为教学当时版本；**实际构建以根 `pom.xml` 的 4.0.10 / JDK 25 / Cloud 2025.1.5 / SCA 2025.1.0.0 为准**。
+> 第 2 章「环境搭建」保留原始讲义，其中 Spring Boot 2.1.6 / JDK 8 / Nacos 1.0.1 / SCA 2.1.1 等为教学当时版本；**实际构建以根 `pom.xml` 的 4.0.10 / JDK 25 / Cloud 2025.1.5 / SCA 2025.1.0.0 为准**。
 
 ## 启动命令
 
@@ -128,7 +128,7 @@ mvn clean install    # 根目录构建（JDK / Maven 版本见下方 3.2 环境�
 
 ## 边界
 
-- 这是金融交易平台的课程学习 / 技术选型讲义工程，`docs/demo/` 提供 admin / screen / trade 三端静态 mock 演示（访问码 `itxinfei`），未做生产级压测与安全审计。
+- 这是金融交易平台的技术选型与演示工程，`docs/demo/` 提供 admin / screen / trade 三端静态 mock 演示（访问码 `itxinfei`），未做生产级压测与安全审计。
 - 文中技术对比与选型案例用于教学，接真实交易前请自行补齐合规、风控与资金安全验证。
 
 ## 开源协议

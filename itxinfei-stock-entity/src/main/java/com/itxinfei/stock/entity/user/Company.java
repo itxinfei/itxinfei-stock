@@ -8,7 +8,7 @@ import java.util.Date;
 /**
  * <p>Description: 公司信息表</p>
  * @date 2019/11/20
- * @author 贺锟 
+ * @author itxinfei
  * @version 1.0
  * @name  Mirson
  * <p>Copyright:Copyright(c)2019</p>

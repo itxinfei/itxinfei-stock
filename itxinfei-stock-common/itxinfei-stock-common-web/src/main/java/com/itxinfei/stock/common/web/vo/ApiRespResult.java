@@ -8,7 +8,7 @@ import java.io.Serializable;
 /**
  * <p>Description:  统一API接口数据返回对象 </p>
  * @date 2020/1/3
- * @author 贺锟 
+ * @author itxinfei
  * @version 1.0
  * <p>Copyright:Copyright(c)2019</p>
  */

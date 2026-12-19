@@ -30,7 +30,7 @@ import com.itxinfei.stock.admin.user.service.IAuthorityUserService;
 /**
  * <p>Description: </p>
  * @date  
- * @author   
+ * @author itxinfei
  * @version 1.0
  * @name   
  * <p>Copyright:Copyright(c)2020</p>

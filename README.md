@@ -73,7 +73,7 @@
 以下为 2026-12-19 对当前工作区的结构统计（非压测数据）：
 
 - **后端结构**：根 POM 聚合 **23 个 Maven 模块**；约 **338 个 Java 文件**、**12 个启动类**（其中 11 个为业务服务，另 1 个为 `mybatis-generator` 代码生成器）、约 **6 个 Controller**（服务间以 gRPC / Feign 风格调用为主）。
-- **版本与构建**：根 POM **未继承 `spring-boot-starter-parent`**（自管依赖版本，`.github/workflows/ci.yml` 注释明确「自管版本、无 Boot parent、编译目标 JDK 25」）；Spring Boot **4.0.10**、Spring Cloud **2025.1.5**、`maven.compiler.source/target=25`、maven-compiler-plugin 3.14.1。
+- **版本与构建**：根 POM **继承 `spring-boot-starter-parent` 4.0.10**（`pom.xml` `<parent>` 实测）；Spring Boot **4.0.10**、Spring Cloud **2025.1.5**、`maven.compiler.source/target=25`、maven-compiler-plugin 3.14.1。
 - **服务端口（bootstrap-dev.yml / application.yml 实测，dev profile）**：gateway **10680**、oauth **9999**、user **10681**、quote **10692**、proxy **10693**、admin-user **10691**、deal **10695**、pending **10697**、position **10698**、finance **10699**、task **20899**；uat / prd profile 端口不同（如 pending-prd 10696、多个 uat 为 10691），以各 `bootstrap-*.yml` 为准。
 - **前端形态**：全仓 **0 个 package.json**，无独立前端工程；`docs/demo/` 含 **admin / screen / trade** 三端静态演示，`docs/screenshots/` 附 **4 张**截图，`docs/paid/` 附商业交付方案，`docs/brand/banner.png` 为项目 Banner。
 - **数据脚本**：仓库**未随附 SQL 文件**（0 个 `.sql`），库表需按实体与部署文档自行准备。
@@ -107,7 +107,7 @@
 
 ```text
 itxinfei-stock/
-├── pom.xml                                  自管版本（无 Boot parent；Boot 4.0.10 / SC 2025.1.5 / JDK 25）
+├── pom.xml                                  继承 spring-boot-starter-parent 4.0.10（SC 2025.1.5 / JDK 25）
 ├── itxinfei-stock-gateway/                  API 网关（10680，BullsStockGatewayApplication）
 ├── itxinfei-stock-oauth/                    认证授权（9999，TradeAuthApplication）
 ├── itxinfei-stock-user/                     用户服务（10681）

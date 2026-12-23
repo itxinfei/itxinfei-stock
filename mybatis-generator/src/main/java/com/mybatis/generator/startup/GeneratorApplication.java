@@ -13,7 +13,7 @@ import java.util.List;
  * @date 2020/1/3
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 public class GeneratorApplication {
 private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(GeneratorApplication.class);

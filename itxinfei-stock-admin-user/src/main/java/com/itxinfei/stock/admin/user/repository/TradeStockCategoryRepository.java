@@ -24,7 +24,7 @@ import io.swagger.v3.oas.annotations.Operation;
  * @author itxinfei
  * @version 1.0
  * @name   
- * <p>Copyright:Copyright(c)2020</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @RepositoryRestResource(path = "/authorityTradeStockCat")
 public interface TradeStockCategoryRepository extends QuerydslPredicateExecutor<TradeStockCategory>, QuerydslBinderCustomizer<QTradeStockCategory>,

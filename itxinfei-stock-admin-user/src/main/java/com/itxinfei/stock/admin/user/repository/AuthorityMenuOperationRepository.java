@@ -20,7 +20,7 @@ import java.util.List;
  * @author itxinfei
  * @version 1.0
  * @name  Mirson
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @RepositoryRestResource(path = "/authorityMenuOperation")
 public interface AuthorityMenuOperationRepository extends CrudRepository<AuthorityMenuOperation, Long>, PagingAndSortingRepository<AuthorityMenuOperation, Long>, JpaSpecificationExecutor<AuthorityMenuOperation> {

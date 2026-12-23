@@ -24,7 +24,7 @@ import java.util.List;
  * @date 2019/7/29
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @RepositoryRestResource(path = "/authorityMenu")
 public interface AuthorityMenuRepository extends QuerydslPredicateExecutor<AuthorityMenu>, QuerydslBinderCustomizer<QAuthorityMenu>,

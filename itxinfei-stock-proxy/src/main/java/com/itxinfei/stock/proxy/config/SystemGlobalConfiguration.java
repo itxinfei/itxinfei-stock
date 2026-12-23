@@ -17,7 +17,7 @@ import org.springframework.integration.redis.util.RedisLockRegistry;
  * @author itxinfei
  * @version 1.0
  * @name  Mirson
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @Configuration
 @EnableAutoConfiguration(exclude = {DataSourceAutoConfiguration.class,

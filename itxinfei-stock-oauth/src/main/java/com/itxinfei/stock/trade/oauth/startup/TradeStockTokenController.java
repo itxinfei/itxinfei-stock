@@ -18,7 +18,7 @@ import org.springframework.web.servlet.ModelAndView;
  * @date 2019/7/19
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @RestController
 @RequestMapping("/token")

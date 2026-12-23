@@ -12,7 +12,7 @@ import java.util.Date;
  * @author itxinfei
  * @version 1.0
 
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @Repository
 public interface IStockUserDao {

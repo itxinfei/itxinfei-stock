@@ -12,7 +12,7 @@ import org.springframework.stereotype.Service;
  * @date 2020/1/7
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @Service
 public class TradeGlobalConfigServiceImpl implements ITradeGlobalConfigService {

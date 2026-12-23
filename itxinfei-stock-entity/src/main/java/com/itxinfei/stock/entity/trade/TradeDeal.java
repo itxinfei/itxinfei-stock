@@ -13,7 +13,7 @@ import java.util.Date;
  * @date 
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2020</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @Tag(name = "HATEOAS接口-成交记录管理(TradeDeal)")
 @Entity

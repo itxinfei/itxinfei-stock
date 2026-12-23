@@ -4,7 +4,7 @@ package com.itxinfei.stock.common.exception;
  * @date 2020/1/2
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 public abstract class AbstractException extends Exception {
     private static final long serialVersionUUID = -1L;

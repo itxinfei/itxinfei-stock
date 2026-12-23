@@ -15,7 +15,7 @@ import lombok.extern.log4j.Log4j2;
  * @date 
  * @author itxinfei
  * @version 1.0
- * <p>Copyright:Copyright(c)2020</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 @Log4j2
 public class ClientBoundHandler extends SimpleChannelInboundHandler<Object> {

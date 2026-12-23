@@ -17,7 +17,7 @@ import java.util.Date;
  * @version 1.0
  * @date 2019/8/19
  * @name Mirson
- * <p>Copyright:Copyright(c)2019</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞）</p>
  */
 public class DateUtils {
 private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(DateUtils.class);

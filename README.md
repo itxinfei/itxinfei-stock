@@ -135,7 +135,7 @@ itxinfei-stock/
 
 | 类别 | 选型（以根 POM 与各模块 pom.xml 实际声明为准） |
 | --- | --- |
-| 后端框架 | Spring Boot **4.0.10**（自管版本、无 Boot parent）、JDK **25**、Spring Cloud **2025.1.5**、Spring Cloud Alibaba **2025.1.0.0** |
+| 后端框架 | Spring Boot **4.0.10**（根 POM 继承 `spring-boot-starter-parent` 4.0.10）、JDK **25**、Spring Cloud **2025.1.5**、Spring Cloud Alibaba **2025.1.0.0** |
 | 注册 / 网关 / 容错 | Nacos、Spring Cloud Gateway、Sentinel |
 | 分布式事务 / 消息 | Seata、RocketMQ |
 | 通信 | gRPC（struct-proto + grpc-demo）、Netty（行情长连接相关） |
@@ -144,7 +144,7 @@ itxinfei-stock/
 | 前端 | 无独立 npm 工程；`docs/demo/` 为静态 HTML / JS mock 演示 |
 | 演示与部署 | GitHub Pages + Cloudflare Pages、GitHub Actions CI（JDK 25） |
 
-> 说明：本仓根 POM 未继承 `spring-boot-starter-parent`，版本由根 POM 依赖管理统一控制；具体依赖版本以各模块 `pom.xml` 为准，本 README 的结构数字为 2026-12-19 工作区实测。
+> 说明：本仓根 POM 继承 `spring-boot-starter-parent:4.0.10`（`<relativePath/>` 空标签），Boot 版本与插件管理由 parent 托管；具体依赖版本以各模块 `pom.xml` 为准，本 README 的结构数字为 2026-12-19 工作区实测。
 
 ## 快速启动
 
@@ -212,8 +212,8 @@ dev profile 下：gateway 10680、oauth 9999、user 10681、quote 10692、proxy 
 **3. 可以直接用于真实股票、期货或外汇交易吗？**
 不可以。本仓是教学模拟工程，不接真实行情与资金，也不具备金融牌照；真实证券、期货、外汇交易必须通过持牌机构与合规通道，未经许可运营交易平台存在严重法律风险。
 
-**4. 为什么根 POM 没有继承 spring-boot-starter-parent？**
-该仓采用自管版本方式（CI 注释已说明），在根 POM 中统一管理 Spring Boot 4.0.10、Spring Cloud 2025.1.5 与 JDK 25 编译目标；构建时以根 POM 依赖管理为准。
+**4. 根 POM 继承了 spring-boot-starter-parent 吗？**
+继承。根 POM 通过 `<parent>` 引入 `spring-boot-starter-parent:4.0.10` 且 `<relativePath/>` 为空标签（从本机仓库解析），Boot 版本与插件管理由 parent 托管；Cloud / Alibaba / JDK 25 等版本在根 POM 属性中显式声明。
 
 **5. 行情和撮合是真实的吗？**
 不是。行情为示例 / 模拟数据，撮合、仓位与资金均为教学实现，不保证正确性与资金安全，也不连接任何真实交易所或行情源。

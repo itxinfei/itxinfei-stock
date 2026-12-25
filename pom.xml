@@ -53,7 +53,7 @@
         <spring-cloud.version>2025.1.5</spring-cloud.version>
         <druid.version>1.2.28</druid.version>
         <project.stock.version>1.0.0</project.stock.version>
-        <spring-boot.version>4.0.10</spring-boot.version>
+        <spring-boot.version>4.2.1</spring-boot.version>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <maven-compiler-plugin.version>3.14.1</maven-compiler-plugin.version>

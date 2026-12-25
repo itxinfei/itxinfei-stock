@@ -9,10 +9,10 @@
 
 <p align="center">
   <b>GitHub Pages</b>　
-  <a href="https://itxinfei.github.io/itxinfei-stock/"><b>🌐 官网</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-stock/demo/admin/"><b>🖥️ 运营后台</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-stock/demo/screen/"><b>📊 风控大屏</b></a> ·
-  <a href="https://itxinfei.github.io/itxinfei-stock/demo/trade/"><b>📈 交易端</b></a>
+  <a href="https://itxinfei-stock.pages.dev/"><b>🌐 官网</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/admin/"><b>🖥️ 运营后台</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/screen/"><b>📊 风控大屏</b></a> ·
+  <a href="https://itxinfei-stock.pages.dev/demo/trade/"><b>📈 交易端</b></a>
 </p>
 
 <p align="center">
@@ -105,9 +105,9 @@
 
 在线静态演示（访问码 `itxinfei`，`admin / demo123456`）：
 
-- [运营后台（GitHub Pages）](https://itxinfei.github.io/itxinfei-stock/demo/admin/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/admin/)
-- [风控大屏（GitHub Pages）](https://itxinfei.github.io/itxinfei-stock/demo/screen/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/screen/)
-- [交易端（GitHub Pages）](https://itxinfei.github.io/itxinfei-stock/demo/trade/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/trade/)
+- [运营后台（GitHub Pages）](https://itxinfei-stock.pages.dev/demo/admin/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/admin/)
+- [风控大屏（GitHub Pages）](https://itxinfei-stock.pages.dev/demo/screen/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/screen/)
+- [交易端（GitHub Pages）](https://itxinfei-stock.pages.dev/demo/trade/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/demo/trade/)
 
 > 在线演示为静态 mock，不连接真实行情与交易后端、不产生订单与资金变动；完整功能以本地启动的微服务为准。
 
@@ -172,7 +172,7 @@ mvn -f pom.xml -DskipTests compile
 
 ### 3. 前端与演示
 
-仓库不含可构建的 npm 前端工程；运营后台、风控大屏与交易端以 `docs/demo/` 静态演示为准。在线访问 [GitHub Pages 演示站](https://itxinfei.github.io/itxinfei-stock/) 或 [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / demo123456` 查看三端静态演示；在线页面不连接真实后端。
+仓库不含可构建的 npm 前端工程；运营后台、风控大屏与交易端以 `docs/demo/` 静态演示为准。在线访问 [GitHub Pages 演示站](https://itxinfei-stock.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / demo123456` 查看三端静态演示；在线页面不连接真实后端。
 
 ### 4. 部署参考
 
@@ -180,7 +180,7 @@ mvn -f pom.xml -DskipTests compile
 
 ## 文档与资源
 
-- [项目官网（GitHub Pages）](https://itxinfei.github.io/itxinfei-stock/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)
+- [项目官网（GitHub Pages）](https://itxinfei-stock.pages.dev/) · [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)
 - [docs/demo/](docs/demo/)：admin / screen / trade 三端静态演示站源码。
 - [docs/screenshots/](docs/screenshots/)：界面截图；[docs/paid/](docs/paid/)：商业交付说明。
 - [README.en.md](README.en.md)：English README。
@@ -229,7 +229,7 @@ dev profile 下：gateway 10680、oauth 9999、user 10681、quote 10692、proxy 
 不是。行情为示例 / 模拟数据，撮合、仓位与资金均为教学实现，不保证正确性与资金安全，也不连接任何真实交易所或行情源。
 
 **6. 在线演示怎么进？**
-访问 [GitHub Pages](https://itxinfei.github.io/itxinfei-stock/) 或 [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / demo123456` 查看三端静态演示；在线页面不连接真实后端。
+访问 [GitHub Pages](https://itxinfei-stock.pages.dev/) 或 [Cloudflare 镜像](https://itxinfei-stock.pages.dev/)，输入访问码 `itxinfei`，使用 `admin / demo123456` 查看三端静态演示；在线页面不连接真实后端。
 
 **7. 如何编译验证后端？**
 在仓库根目录执行 `mvn -DskipTests compile`，2026-12-19 本机 JDK 25 环境验证 EXIT=0；GitHub Actions 的 CI 同样使用 JDK 25 编译，实际状态以 Actions 运行为准。

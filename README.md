@@ -186,6 +186,14 @@ mvn -f pom.xml -DskipTests compile
 - [README.en.md](README.en.md)：English README。
 - 仓库：[Gitee](https://gitee.com/itxinfei/itxinfei-stock) · [GitHub](https://github.com/itxinfei/itxinfei-stock) · [Releases](https://gitee.com/itxinfei/itxinfei-stock/releases)。
 
+## 上游来源与归属
+
+本项目并非从零原创，包含源自以下公开项目的代码或设计元素（上游名称依据本地提交记录、包结构与代码特征核对）：
+
+- **尚未核实**：二次开发。该部分原始著作权归原作者所有，许可以其上游发布时附带的许可证为准（原始许可尚待核实，需人工确认后方可再许可）。
+
+本仓 LICENSE 仅覆盖我方改写与新增的部分，不构成对上游代码的再许可。如需将上游部分用于闭源商用，请自行联系原作者取得授权；来源说明另见根目录 NOTICE。
+
 ## 边界与限制
 
 - **教学 / 模拟交易定位，非真实金融平台**：本仓仅用于学习微服务、行情、撮合、仓位与风控技术，**不接真实行情源、不接真实资金，不构成证券、期货、外汇、加密资产等交易平台、投资建议或金融服务**；「对标 MT4/MT5」仅指技术形态参考，不代表与任何真实交易软件存在关联或兼容承诺。

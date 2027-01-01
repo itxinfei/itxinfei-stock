@@ -23,10 +23,10 @@ import io.swagger.v3.oas.annotations.Operation;
 /**
  * <p>Description: </p>
  * @date  
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
  * @name   
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @RepositoryRestResource(path = "/authorityTradeStock")
 public interface TradeStockRepository extends QuerydslPredicateExecutor<TradeStock>, QuerydslBinderCustomizer<QTradeStock>, CrudRepository<TradeStock, Long>, PagingAndSortingRepository<TradeStock, Long>, JpaSpecificationExecutor<TradeStock> {

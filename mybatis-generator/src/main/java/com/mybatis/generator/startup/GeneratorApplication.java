@@ -11,9 +11,9 @@ import java.util.List;
 /**
  * <p>Description: 代码生成器的启动类 </p>
  * @date 2020/1/3
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 public class GeneratorApplication {
 private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(GeneratorApplication.class);

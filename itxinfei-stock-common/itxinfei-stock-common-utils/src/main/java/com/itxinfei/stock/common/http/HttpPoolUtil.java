@@ -471,7 +471,7 @@ public class HttpPoolUtil {
 
 	/**
 	 * 封装HTTP返回值
-	 * @author itxinfei
+	 * @author itxinfei（心飞为你飞）
 	 * @version Revision: 0.01  Date: 2011-12-21 下午3:09:18
 	 */
 	public static class HttpResult

@@ -13,11 +13,11 @@ import java.util.Date;
 /**
  * <p>Description: </p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
  * @date 2019/8/19
  * @name Mirson
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 public class DateUtils {
 private static final org.slf4j.Logger log = org.slf4j.LoggerFactory.getLogger(DateUtils.class);

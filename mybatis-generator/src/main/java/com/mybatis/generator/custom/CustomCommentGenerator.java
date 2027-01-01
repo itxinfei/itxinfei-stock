@@ -15,9 +15,9 @@ import java.util.Date;
 /**
  * <p>Description:自定义的注释生成器 </p>
  * @date 2020/1/3
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 public class CustomCommentGenerator  extends DefaultCommentGenerator {
 

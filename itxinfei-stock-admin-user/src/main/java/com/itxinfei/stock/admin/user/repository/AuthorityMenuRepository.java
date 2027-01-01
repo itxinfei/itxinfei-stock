@@ -22,9 +22,9 @@ import java.util.List;
 /**
  * <p>Description: </p>
  * @date 2019/7/29
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @RepositoryRestResource(path = "/authorityMenu")
 public interface AuthorityMenuRepository extends QuerydslPredicateExecutor<AuthorityMenu>, QuerydslBinderCustomizer<QAuthorityMenu>,

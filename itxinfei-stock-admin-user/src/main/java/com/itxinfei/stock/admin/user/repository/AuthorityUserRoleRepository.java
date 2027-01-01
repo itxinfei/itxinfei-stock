@@ -19,10 +19,10 @@ import java.util.List;
 /**
  * <p>Description: </p>
  * @date 2019/7/30
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
  * @name mirson
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @RepositoryRestResource(path = "/authorityUserRole")
 public interface AuthorityUserRoleRepository extends CrudRepository<AuthorityUserRole, Long>, PagingAndSortingRepository<AuthorityUserRole, Long>, JpaSpecificationExecutor<AuthorityUserRole> {

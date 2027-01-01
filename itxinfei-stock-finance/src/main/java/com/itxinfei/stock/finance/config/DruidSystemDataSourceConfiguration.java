@@ -14,10 +14,10 @@ import com.alibaba.druid.pool.DruidDataSource;
 /**
  * <p>Description: 多数据源配置 </p>
  * @date 2019/8/6
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
  * @name mirson
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @Configuration
 public class DruidSystemDataSourceConfiguration {

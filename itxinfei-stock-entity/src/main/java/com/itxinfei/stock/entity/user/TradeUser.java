@@ -10,9 +10,9 @@ import java.util.Date;
 /**
  * <p>Description: </p>
  * @date 2020/1/2
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @Data
 @Entity

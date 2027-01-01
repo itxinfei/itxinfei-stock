@@ -16,7 +16,7 @@ import java.util.function.Consumer;
 /**
  * <p>Description: 行情消息消费绑定配置</p>
  *
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
  */
 @Configuration

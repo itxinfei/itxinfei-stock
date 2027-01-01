@@ -17,9 +17,9 @@ import java.util.List;
 /**
  * <p>Description: </p>
  * @date 2019/7/30
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @Repository
 public interface AuthorityRoleOperationRepository extends CrudRepository<AuthorityRoleOperation, Long>, PagingAndSortingRepository<AuthorityRoleOperation, Long>, JpaSpecificationExecutor<AuthorityRoleOperation> {

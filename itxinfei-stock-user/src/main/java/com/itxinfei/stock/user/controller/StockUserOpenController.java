@@ -17,9 +17,9 @@ import jakarta.validation.Valid;
 /**
  * <p>Description: </p>
  * @date 
- * @author itxinfei
+ * @author itxinfei（心飞为你飞）
  * @version 1.0
- * <p>Copyright (c) 2026 itxinfei（心飞）</p>
+ * <p>Copyright (c) 2026 itxinfei（心飞为你飞）
  */
 @RestController
 @RequestMapping("/open")
